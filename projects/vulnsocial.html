@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VulnSocial — attention-driven CVE intelligence | Ashish Kharbanda</title>
+<meta name="description" content="VulnSocial ranks CVEs by live attention — proof-of-concept momentum, active exploitation and CISA KEV — instead of static severity. A captured view of the ranked feed.">
+<link rel="canonical" href="https://ashishkhar.github.io/portfolio/projects/vulnsocial.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bodoni500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css?v=5">
+<link rel="stylesheet" href="../assets/css/page.css?v=2">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead">
+  <nav class="nav" aria-label="Primary">
+    <a class="nav__mark" href="../index.html">Ashish Kharbanda <span>— work</span></a>
+    <ul class="nav__list">
+      <li><a href="../index.html#projects">Work</a></li>
+      <li><a href="../index.html#record">Record</a></li>
+      <li><a href="../index.html#writing">Writing</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <a class="nav__mail" href="mailto:kharbandaashish01@gmail.com">Available for work</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div>
+      <p class="edition">Case study · live product</p>
+      <h1>VulnSocial</h1>
+      <p class="page-sub">Attention-driven CVE intelligence.</p>
+      <p class="page-desc">A public tracker that shows which CVEs are trending for a product version or sector, ranked by proof-of-concept momentum, active exploitation and CISA KEV additions instead of a static CVSS score. Built and run solo; 100,000+ page views.</p>
+      <p class="links"><a href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">Open live site <span aria-hidden="true">↗</span></a><a href="../index.html#projects">Back to work</a></p>
+    </div>
+  </section>
+
+  <figure class="shot">
+    <img src="../assets/img/vulnsocial.webp?v=2" width="1400" height="487" alt="The VulnSocial home page: a search field, industry picker and ranked feed of CVEs.">
+    <figcaption><span>Interface captured 18 November 2026</span><span>vulnsocial.com</span></figcaption>
+  </figure>
+
+  <section class="feedblock" aria-labelledby="feedhead">
+    <div class="feed-head">
+      <h2 id="feedhead">Ranked feed</h2>
+      <p>Snapshot of the top of the live ranking at capture time. Severity is shown for reference; it is not the sort order.</p>
+    </div>
+    <table class="feed">
+      <caption class="sr-only">Top twelve CVEs by live attention, captured 18 November 2026</caption>
+      <thead><tr><th scope="col">#</th><th scope="col">CVE</th><th scope="col">Severity</th><th scope="col">CVSS</th><th scope="col">Mentions / 30d</th></tr></thead>
+      <tbody>
+<tr>
+  <td class="rank">1</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2024-27834" target="_blank" rel="noopener noreferrer">CVE-2024-27834</a></td>
+  <td><span class="sev sev--medium">medium</span></td>
+  <td class="num">5.5</td>
+  <td class="num">86</td>
+</tr>
+<tr>
+  <td class="rank">2</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2024-10441" target="_blank" rel="noopener noreferrer">CVE-2024-10441</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">9.8</td>
+  <td class="num">—</td>
+</tr>
+<tr>
+  <td class="rank">3</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2021-44228" target="_blank" rel="noopener noreferrer">CVE-2021-44228</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">10.0</td>
+  <td class="num">—</td>
+</tr>
+<tr>
+  <td class="rank">4</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-102895" target="_blank" rel="noopener noreferrer">CVE-2026-102895</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">9.8</td>
+  <td class="num">—</td>
+</tr>
+<tr>
+  <td class="rank">5</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-107441" target="_blank" rel="noopener noreferrer">CVE-2026-107441</a></td>
+  <td><span class="sev sev--high">high</span></td>
+  <td class="num">8.8</td>
+  <td class="num">101</td>
+</tr>
+<tr>
+  <td class="rank">6</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-101767" target="_blank" rel="noopener noreferrer">CVE-2026-101767</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">9.8</td>
+  <td class="num">—</td>
+</tr>
+<tr>
+  <td class="rank">7</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-109518" target="_blank" rel="noopener noreferrer">CVE-2026-109518</a></td>
+  <td><span class="sev sev--unrated">unrated</span></td>
+  <td class="num">—</td>
+  <td class="num">157</td>
+</tr>
+<tr>
+  <td class="rank">8</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-109618" target="_blank" rel="noopener noreferrer">CVE-2026-109618</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">9.8</td>
+  <td class="num">3,253</td>
+</tr>
+<tr>
+  <td class="rank">9</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-0257" target="_blank" rel="noopener noreferrer">CVE-2026-0257</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">9.1</td>
+  <td class="num">—</td>
+</tr>
+<tr>
+  <td class="rank">10</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-104935" target="_blank" rel="noopener noreferrer">CVE-2026-104935</a></td>
+  <td><span class="sev sev--high">high</span></td>
+  <td class="num">8.6</td>
+  <td class="num">93</td>
+</tr>
+<tr>
+  <td class="rank">11</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2025-62861" target="_blank" rel="noopener noreferrer">CVE-2025-62861</a></td>
+  <td><span class="sev sev--unrated">unrated</span></td>
+  <td class="num">—</td>
+  <td class="num">—</td>
+</tr>
+<tr>
+  <td class="rank">12</td>
+  <td><a href="https://vulnsocial.com/cve/CVE-2026-102764" target="_blank" rel="noopener noreferrer">CVE-2026-102764</a></td>
+  <td><span class="sev sev--critical">critical</span></td>
+  <td class="num">9.8</td>
+  <td class="num">—</td>
+</tr>
+      </tbody>
+    </table>
+    <p class="feed-note">Rank order and mention counts come from the public feed. Scores are the published CVSS 3.1 base values; some entries carry no score yet. "—" means the feed showed no value.</p>
+  </section>
+
+  <section class="block-narrow">
+    <h2>How the ranking works</h2>
+    <p>Each CVE collects signals from researcher posts, exploit references, advisories and community discussion. Signals decay over a 30-day window, so a CVE leaves the ranking when attention does. The score is deliberately independent of CVSS: a medium-severity bug with a working proof of concept outranks a critical one nobody is using.</p>
+    <p>What it is not: a patch oracle, a scanner, or a replacement for an asset inventory. It answers one question — what is being worked on right now — and links to the source signals so the answer can be checked.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><span class="foot__mark">AK</span> © 2026 Ashish Kharbanda · snapshot, not a live mirror</p>
+  <p><a href="../index.html">← Back to index</a></p>
+</footer>
+</body>
+</html>

@@ -23,7 +23,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/bodoni500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plex400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=2">
+<link rel="stylesheet" href="assets/css/site.css?v=5">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"https://ashishkhar.github.io/portfolio/#person","name":"Ashish Kharbanda","jobTitle":"AI Security Researcher","description":"AI security researcher building LLM honeypots, security models and CVE intelligence.","url":"https://ashishkhar.github.io/portfolio/","image":"https://ashishkhar.github.io/portfolio/assets/img/portrait-840.webp","email":"mailto:kharbandaashish01@gmail.com","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Southampton"},"knowsAbout":["AI security","Threat intelligence","LLM fine-tuning","Malware analysis","STIX 2.1"],"sameAs":["https://www.linkedin.com/in/ashishkhar","https://github.com/ashishkhar","https://medium.com/@kharbandaashish01"]}}
@@ -141,7 +141,7 @@
             <p class="chips"><span>SMB</span><span>RDP</span><span>LLM</span><span>Python</span></p>
             <p class="links"><span class="note">Internal research deployment</span></p>
           </div>
-          <figure class="plate" data-plate="scan" data-art="honeypot">
+          <figure class="plate" data-plate="scan" data-art="honeypot" data-live="1">
             <canvas aria-hidden="true"></canvas>
             <figcaption><span>PLATE 01 · SMB · RDP · SSH · MSSQL</span><span>Session state held natively</span></figcaption>
           </figure>
@@ -150,21 +150,21 @@
 
       <article class="card card--half" data-reveal>
         <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">vulnsocial.com</span><span class="card__state">live</span></div>
-        <figure class="plate" data-plate="diagonal" data-art="feed">
-          <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 02 · PoC momentum · KEV · exploitation</span><span>Ranked, not scored</span></figcaption>
+        <figure class="plate plate--shot">
+          <img src="assets/img/vulnsocial.webp" width="1400" height="487" loading="lazy" decoding="async" alt="VulnSocial interface showing a ranked CVE feed with severity badges.">
+          <figcaption><span>PLATE 02 · Ranked feed</span><span>vulnsocial.com</span></figcaption>
         </figure>
         <div class="card__body">
           <h3 id="p2">VulnSocial</h3>
           <p>A vulnerability attention tracker. Ranks CVEs affecting a chosen product or sector by proof-of-concept momentum, active exploitation and CISA KEV additions rather than static severity.</p>
           <p class="chips"><span>49k CVEs</span><span>164k signals</span><span>Ranking</span></p>
-          <p class="links"><a href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">Open feed <span aria-hidden="true">↗</span></a><span class="note">100k views</span></p>
+          <p class="links"><a href="projects/vulnsocial.html">Case study <span aria-hidden="true">→</span></a><a href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a><span class="note">100k views</span></p>
         </div>
       </article>
 
       <article class="card card--half" data-reveal>
         <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">cti/stix2.1/opsin</span><span class="card__state">live · cited</span></div>
-        <figure class="plate" data-plate="sweep" data-art="signal">
+        <figure class="plate" data-plate="radial" data-art="graph">
           <canvas aria-hidden="true"></canvas>
           <figcaption><span>PLATE 03 · Actor → malware → C2 → victim</span><span>STIX 2.1 relationships</span></figcaption>
         </figure>
@@ -345,6 +345,7 @@
           <li><a href="https://github.com/ashishkhar/reasoning-agents-framework" target="_blank" rel="noopener noreferrer">reasoning-agents</a><span>github.com/ashishkhar/reasoning-agents-framework</span><em>code</em></li>
           <li><a href="projects/stix-visualizer.html">STIX detail</a><span>projects/stix-visualizer.html</span><em>page</em></li>
           <li><a href="projects/insightdocs.html">InsightDocs detail</a><span>projects/insightdocs.html</span><em>page</em></li>
+          <li><a href="projects/vulnsocial.html">VulnSocial case study</a><span>projects/vulnsocial.html</span><em>page</em></li>
           <li><a href="projects/cve-dashboard.html">CVE detail</a><span>projects/cve-dashboard.html</span><em>page</em></li>
         </ul>
       </div>

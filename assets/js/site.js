@@ -164,7 +164,7 @@
       for (let k = 0; k < mask.length; k++) {
         if (!mask[k] || order[k] > t) continue;
         const x = (k % cols) * STEP + cx, y = ((k / cols) | 0) * STEP + cx;
-        const r = 0.65 + lum[k] * lum[k] * 3.1;
+        const r = 0.55 + lum[k] * lum[k] * 2.5;
         ctx.moveTo(x + r, y);
         ctx.arc(x, y, r, 0, 6.2832);
       }
@@ -329,8 +329,10 @@
   };
 
   const plates = [...document.querySelectorAll('.plate')];
+  const starters = [];
   for (const plate of plates) {
     const cv = plate.querySelector('canvas');
+    if (!cv) continue;
     const g2 = cv.getContext('2d', { alpha: true });
     const kind = plate.dataset.plate;
     const artName = plate.dataset.art;
@@ -374,7 +376,7 @@
       for (let k = 0; k < order.length; k++) order[k] /= max;
     };
 
-    const paint = (t) => {
+    const paint = (t, phase = 0) => {
       g2.clearRect(0, 0, cols * step, rows * step);
       const cx = step / 2;
       g2.fillStyle = dim; g2.globalAlpha = 0.32;
@@ -389,7 +391,7 @@
       for (let k = 0; k < mask.length; k++) {
         if (!mask[k] || order[k] > t) continue;
         const x = (k % cols) * step + cx, y = ((k / cols) | 0) * step + cx;
-        const r = 1.2 + (1 - order[k]) * 1.6;
+        const r = (0.9 + (1 - order[k]) * 1.25) * (1 + 0.2 * Math.sin(phase + order[k] * 6.283));
         g2.moveTo(x + r, y);
         g2.arc(x, y, r, 0, 7);
       }
@@ -402,7 +404,16 @@
       last = now;
       const t = Math.min(1, (now - start) / 1250);
       paint(t);
-      if (t < 1) raf = requestAnimationFrame(frame); else { raf = 0; done = true; }
+      if (t < 1) raf = requestAnimationFrame(frame); else { raf = 0; done = true; if (liveOn && !reduce) { liveStart = performance.now(); liveRAF = requestAnimationFrame(live); } }
+    };
+
+    const liveOn = plate.dataset.live === '1';
+    let liveRAF = 0, liveLast = 0, liveStart = 0;
+    const live = (now) => {
+      if (now - liveLast < 50) { liveRAF = requestAnimationFrame(live); return; }
+      liveLast = now;
+      paint(1, (now - liveStart) / 800);
+      liveRAF = requestAnimationFrame(live);
     };
 
     const play = () => {
@@ -415,10 +426,12 @@
       setTimeout(() => { if (!done) paint(1); }, 1450);
     };
 
-    if (reduce || !('IntersectionObserver' in window)) play();
+    const run = () => { if (plate.dataset.done) return; plate.dataset.done = '1'; play(); };
+
+    if (reduce || !('IntersectionObserver' in window)) run();
     else {
       const io = new IntersectionObserver((entries) => {
-        for (const e of entries) if (e.isIntersecting) { io.unobserve(e.target); play(); }
+        for (const e of entries) if (e.isIntersecting) { io.unobserve(e.target); run(); }
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.15 });
       io.observe(plate);
     }
@@ -428,6 +441,31 @@
       clearTimeout(rt);
       rt = setTimeout(() => { if (done) { build(); paint(1); } }, 180);
     }).observe(plate);
+    starters.push({ plate, run });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        if (raf) cancelAnimationFrame(raf); raf = 0;
+        if (liveRAF) cancelAnimationFrame(liveRAF); liveRAF = 0;
+      } else if (liveOn && !reduce && done && !liveRAF) {
+        liveStart = performance.now();
+        liveRAF = requestAnimationFrame(live);
+      }
+    });
   }
+
+  // if observers are throttled (occluded tab, prerender), paint what is on screen
+  setTimeout(() => {
+    for (const { plate, run } of starters) {
+      const r = plate.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < innerHeight) run();
+    }
+    for (const el of document.querySelectorAll('[data-reveal]:not([data-revealed])')) {
+      if (el.getBoundingClientRect().top < innerHeight * 1.4) el.setAttribute('data-revealed', '');
+    }
+    for (const b of document.querySelectorAll('.block:not(.in)')) {
+      if (b.getBoundingClientRect().top < innerHeight) b.classList.add('in');
+    }
+  }, 1200);
 })();
 

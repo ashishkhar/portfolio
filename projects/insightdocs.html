@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How the InsightDocs retrieval-augmented pipeline was built: ingestion, chunking, hybrid retrieval and per-stage evaluation.">
     <title>InsightDocs | Ashish Kharbanda</title>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/project-detail.css">
+    <link rel="stylesheet" href="../css/project-detail.css?v=2">
     <link rel="stylesheet" href="../css/vectors.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -240,7 +241,7 @@
         }
     </style>
     <link rel="preload" href="../assets/fonts/grenze700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../assets/css/detail.css">
+    <link rel="stylesheet" href="../assets/css/detail.css?v=2">
 </head>
 <body class="detail">
     <header class="glass-nav">
@@ -742,23 +743,23 @@
                 
                 <div class="feature-grid">
                     <div class="feature-block" data-aos="fade-up" data-aos-delay="200">
-                        <h3>No-Code RAG Platform</h3>
-                        <p>Create custom document-based chatbots without any programming knowledge. The intuitive interface lets anyone set up and deploy sophisticated document AI systems in minutes.</p>
+                        <h3>Custom ingestion</h3>
+                        <p>Parsers, chunkers and metadata extraction built for the corpus rather than a generic uploader.</p>
                     </div>
                     
                     <div class="feature-block" data-aos="fade-up" data-aos-delay="300">
-                                <h3>Multiple LLM Integration</h3>
-                        <p>Cleanly switch between various language model providers including OpenAI, OpenRouter, and Ollama with flexible model selection to optimize for cost and performance.</p>
+                                <h3>Hybrid retrieval</h3>
+                        <p>Dense and lexical retrieval combined, so exact identifiers and paraphrase both resolve.</p>
                             </div>
                     
                     <div class="feature-block" data-aos="fade-up" data-aos-delay="400">
-                                <h3>Advanced Vector Search</h3>
-                        <p>Engineered vector database using FAISS and pgvector delivers 30%+ improved retrieval precision, ensuring the most relevant document sections are used for generating responses.</p>
+                                <h3>Evaluation harness</h3>
+                        <p>Per-stage measurement of recall, grounding and latency, run before any prompt or chunking change ships.</p>
                             </div>
                     
                     <div class="feature-block" data-aos="fade-up" data-aos-delay="500">
-                                <h3>Secure Authentication</h3>
-                        <p>Multi-tier authentication system via Google OAuth and role-based access control ensures your sensitive documents remain protected while maintaining clean user experience.</p>
+                                <h3>Provider neutral</h3>
+                        <p>One interface for local, hosted and air-gapped models; vectors and documents stay on the host.</p>
                             </div>
                     
                     <div class="feature-block" data-aos="fade-up" data-aos-delay="600">
@@ -893,7 +894,7 @@
                     <i class="fas fa-arrow-left"></i>
                     <span>Simon Game</span>
                 </a>
-                <a href="../index.html#projects" class="all-projects">
+                <a href="../index.html#projects" class="all-projects" aria-label="All projects">
                     <i class="fas fa-th"></i>
                 </a>
                 <a href="cve-dashboard.html" class="next-project">
@@ -910,13 +911,13 @@
                 <div style="font-size: 28px; font-weight: 700; margin-bottom: 16px;">AK</div>
                 
                 <div style="display: flex; gap: 24px; margin: 24px 0;">
-                    <a href="https://www.linkedin.com/in/ashishkhar" target="_blank" style="color: #1a1a1a; font-size: 20px;">
+                    <a href="https://www.linkedin.com/in/ashishkhar" target="_blank" style="color: #1a1a1a; font-size: 20px;" aria-label="LinkedIn">
                         <i class="fab fa-linkedin"></i>
                     </a>
-                    <a href="https://medium.com/@kharbandaashish01" target="_blank" style="color: #1a1a1a; font-size: 20px;">
+                    <a href="https://medium.com/@kharbandaashish01" target="_blank" style="color: #1a1a1a; font-size: 20px;" aria-label="Medium blog">
                         <i class="fab fa-medium"></i>
                     </a>
-                    <a href="https://github.com/ashishkhar" target="_blank" style="color: #1a1a1a; font-size: 20px;">
+                    <a href="https://github.com/ashishkhar" target="_blank" style="color: #1a1a1a; font-size: 20px;" aria-label="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
                 </div>
@@ -926,7 +927,7 @@
                 <p style="font-size: 14px; color: rgba(0, 0, 0, 0.6);">&copy; 2024 Ashish Kharbanda. All rights reserved.</p>
                 
                 <div style="margin-top: 40px;">
-                    <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background-color: rgba(0, 0, 0, 0.05); color: #1a1a1a; transition: all 0.3s ease;">
+                    <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background-color: rgba(0, 0, 0, 0.05); color: #1a1a1a; transition: all 0.3s ease;" aria-label="Back to top">
                         <i class="fas fa-arrow-up"></i>
                     </a>
                 </div>
