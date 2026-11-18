@@ -150,7 +150,7 @@
           const luma = Math.min(1, Math.max(0, (raw - lo) / span));
           const k = y * cols + x;
           lum[k] = luma;
-          mask[k] = luma > 0.46 ? 1 : (luma > 0.14 ? 2 : 0);
+          mask[k] = luma > 0.15 ? 1 : 0;
           order[k] = Math.hypot(x - cols / 2, y - rows / 2) / maxD + Math.random() * 0.14;
         }
       }
@@ -160,21 +160,11 @@
     const paint = (t) => {
       ctx.clearRect(0, 0, cols * STEP, rows * STEP);
       const cx = STEP / 2;
-      ctx.globalAlpha = 0.3;
       ctx.beginPath();
       for (let k = 0; k < mask.length; k++) {
-        if (mask[k] !== 2 || order[k] > t) continue;
+        if (!mask[k] || order[k] > t) continue;
         const x = (k % cols) * STEP + cx, y = ((k / cols) | 0) * STEP + cx;
-        ctx.moveTo(x + 1.1, y);
-        ctx.arc(x, y, 1.1, 0, 6.2832);
-      }
-      ctx.fill();
-      ctx.globalAlpha = 1;
-      ctx.beginPath();
-      for (let k = 0; k < mask.length; k++) {
-        if (mask[k] !== 1 || order[k] > t) continue;
-        const x = (k % cols) * STEP + cx, y = ((k / cols) | 0) * STEP + cx;
-        const r = 1.1 + lum[k] * 2.1;
+        const r = 0.65 + lum[k] * lum[k] * 3.1;
         ctx.moveTo(x + r, y);
         ctx.arc(x, y, r, 0, 6.2832);
       }
@@ -253,59 +243,52 @@
   }
   /* dot projection plates */
   const art = {
-    eye(g, w, h) {
-      const cx = w / 2, cy = h / 2, rw = w * 0.36, rh = h * 0.24;
-      g.beginPath();
-      g.moveTo(cx - rw, cy);
-      g.quadraticCurveTo(cx, cy - rh * 1.9, cx + rw, cy);
-      g.quadraticCurveTo(cx, cy + rh * 1.9, cx - rw, cy);
-      g.stroke();
-      g.beginPath(); g.arc(cx, cy, Math.min(w, h) * 0.15, 0, 7); g.stroke();
-      g.beginPath(); g.arc(cx, cy, Math.min(w, h) * 0.055, 0, 7); g.fill();
-      for (let i = -2; i <= 2; i++) {
-        const a = i * 0.24;
-        g.beginPath();
-        g.moveTo(cx + Math.cos(a) * rw * 1.08, cy + Math.sin(a) * rh * 1.1);
-        g.lineTo(cx + Math.cos(a) * rw * 1.32, cy + Math.sin(a) * rh * 1.6);
-        g.stroke();
-      }
-    },
     honeypot(g, w, h) {
-      const x = w * 0.2, bw = w * 0.52, bh = h * 0.13;
-      for (let i = 0; i < 3; i++) {
-        const y = h * 0.16 + i * h * 0.24;
-        g.strokeRect(x, y, bw, bh);
-        for (let p = 0; p < 4; p++) g.fillRect(x + bw - 12 - p * 5, y + bh / 2 - 1, 2, 2);
-        g.fillRect(x + 6, y + bh / 2 - 1, bw * 0.28, 2);
-      }
-      g.beginPath(); g.moveTo(x - 8, h * 0.16); g.lineTo(x - 8, h * 0.64); g.stroke();
-      g.beginPath(); g.moveTo(x + bw + 8, h * 0.16); g.lineTo(x + bw + 8, h * 0.64); g.stroke();
+      const rows = [0.18, 0.35, 0.52, 0.69];
+      rows.forEach((t, i) => {
+        const y = h * t;
+        g.strokeRect(w * 0.10, y - 5, w * 0.14, 10);
+        g.beginPath(); g.moveTo(w * 0.24, y); g.lineTo(w * 0.46, y); g.stroke();
+        g.strokeRect(w * 0.46, y - 6, w * 0.22, 12);
+        g.beginPath(); g.arc(w * 0.74, y, 2, 0, 7); g.fill();
+        g.beginPath(); g.moveTo(w * 0.78, y); g.lineTo(w * 0.9, y); g.stroke();
+      });
+      g.beginPath(); g.moveTo(w * 0.10, h * 0.12); g.lineTo(w * 0.10, h * 0.75); g.stroke();
     },
     feed(g, w, h) {
-      const base = h * 0.8, n = 6, bw = (w * 0.62) / n;
-      g.beginPath(); g.moveTo(w * 0.18, base); g.lineTo(w * 0.82, base); g.stroke();
-      const hs = [0.16, 0.3, 0.22, 0.42, 0.34, 0.52];
-      hs.forEach((v, i) => { g.fillRect(w * 0.18 + i * bw + 3, base - h * v, bw - 6, h * v); });
-      g.beginPath(); g.moveTo(w * 0.18, h * 0.16); g.lineTo(w * 0.82, h * 0.16); g.stroke();
+      const base = w * 0.14, max = w * 0.62;
+      const rows = [0.62, 0.46, 0.33, 0.22];
+      rows.forEach((v, i) => {
+        const y = h * (0.24 + i * 0.18);
+        g.fillRect(base, y, max * v, 4);
+        g.fillRect(base, y + 6, max * v * 0.55, 1);
+        g.beginPath(); g.moveTo(base, y + 12); g.lineTo(base + max, y + 12); g.stroke();
+      });
+      g.beginPath(); g.moveTo(base, h * 0.12); g.lineTo(base, h * 0.88); g.stroke();
     },
     graph(g, w, h) {
-      const pts = [[0.22,0.34],[0.4,0.2],[0.58,0.36],[0.76,0.24],[0.34,0.66],[0.54,0.72],[0.72,0.6],[0.5,0.46]];
-      const edges = [[0,1],[1,2],[2,3],[0,4],[4,7],[7,2],[7,5],[5,6],[6,3],[4,5]];
-      edges.forEach(([a,b]) => {
-        g.beginPath();
-        g.moveTo(pts[a][0]*w, pts[a][1]*h);
-        g.lineTo(pts[b][0]*w, pts[b][1]*h);
-        g.stroke();
+      const pts = [[0.14,0.5],[0.36,0.28],[0.36,0.72],[0.60,0.5],[0.84,0.28],[0.84,0.72]];
+      const edges = [[0,1],[0,2],[1,3],[2,3],[3,4],[3,5],[1,4],[2,5]];
+      edges.forEach(([a,b]) => { g.beginPath(); g.moveTo(pts[a][0]*w, pts[a][1]*h); g.lineTo(pts[b][0]*w, pts[b][1]*h); g.stroke(); });
+      pts.forEach(([x,y], i) => {
+        if (i === 3) { g.beginPath(); g.arc(x*w, y*h, 5, 0, 7); g.fill(); return; }
+        g.strokeRect(x*w - 4, y*h - 4, 8, 8);
       });
-      pts.forEach(([x,y], i) => { g.beginPath(); g.arc(x*w, y*h, i === 7 ? 3.2 : 2, 0, 7); g.fill(); });
     },
     doc(g, w, h) {
-      g.strokeRect(w*0.24, h*0.14, w*0.34, h*0.68);
-      for (let i = 0; i < 5; i++) g.fillRect(w*0.28, h*(0.24 + i*0.1), w*0.26, 1.4);
-      g.strokeRect(w*0.5, h*0.52, w*0.28, h*0.24);
-      g.fillRect(w*0.54, h*0.6, w*0.2, 1.4);
-      g.fillRect(w*0.54, h*0.66, w*0.14, 1.4);
-      g.beginPath(); g.moveTo(w*0.5, h*0.52); g.lineTo(w*0.24, h*0.3); g.stroke();
+      const stages = 5, bw = w * 0.13, gap = (w * 0.78 - stages * bw) / (stages - 1);
+      for (let i = 0; i < stages; i++) {
+        const x = w * 0.11 + i * (bw + gap), y = h * 0.42;
+        g.strokeRect(x, y, bw, h * 0.16);
+        g.fillRect(x + 4, y + 5, bw - 8, 1.2);
+        g.fillRect(x + 4, y + 9, (bw - 8) * 0.6, 1.2);
+        if (i < stages - 1) {
+          g.beginPath(); g.moveTo(x + bw, y + h * 0.08); g.lineTo(x + bw + gap, y + h * 0.08); g.stroke();
+          g.beginPath(); g.moveTo(x + bw + gap - 3, y + h * 0.08 - 2); g.lineTo(x + bw + gap, y + h * 0.08); g.lineTo(x + bw + gap - 3, y + h * 0.08 + 2); g.stroke();
+        }
+      }
+      g.beginPath(); g.moveTo(w * 0.11, h * 0.24); g.lineTo(w * 0.11, h * 0.76); g.stroke();
+      g.beginPath(); g.moveTo(w * 0.89, h * 0.24); g.lineTo(w * 0.89, h * 0.76); g.stroke();
     },
     signal(g, w, h) {
       const mid = h * 0.40;
@@ -329,11 +312,8 @@
       }
     },
     qr(g, w, h) {
-      const s = Math.min(w, h) * 0.62, x = (w - s) / 2, y = (h - s) / 2, u = s / 11;
-      const finder = (fx, fy) => {
-        g.strokeRect(fx, fy, u*3, u*3);
-        g.fillRect(fx + u, fy + u, u, u);
-      };
+      const s = Math.min(w * 0.5, h * 0.66), x = w * 0.12, y = (h - s) / 2, u = s / 11;
+      const finder = (fx, fy) => { g.strokeRect(fx, fy, u*3, u*3); g.fillRect(fx + u, fy + u, u, u); };
       finder(x, y); finder(x + s - u*3, y); finder(x, y + s - u*3);
       let seed = 3;
       const rnd = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
@@ -341,6 +321,10 @@
         if ((i < 4 && j < 4) || (i > 6 && j < 4) || (i < 4 && j > 6)) continue;
         if (rnd() > 0.52) g.fillRect(x + i*u, y + j*u, u*0.8, u*0.8);
       }
+      g.strokeRect(w * 0.7, h * 0.3, w * 0.18, h * 0.16);
+      g.strokeRect(w * 0.7, h * 0.54, w * 0.18, h * 0.16);
+      g.fillRect(w * 0.73, h * 0.34, w * 0.1, 1.5);
+      g.fillRect(w * 0.73, h * 0.58, w * 0.1, 1.5);
     }
   };
 

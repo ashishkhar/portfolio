@@ -1,7 +1,7 @@
 /* Dark terminal skin for the legacy project detail pages.
    Loaded last; overrides the old light theme without touching it. */
-@font-face{font-family:"Grenze";src:url("../fonts/grenze500.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Grenze";src:url("../fonts/grenze700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Bodoni";src:url("../fonts/bodoni500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Bodoni";src:url("../fonts/bodoni700.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Garamond";src:url("../fonts/garamond.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Plex";src:url("../fonts/plex400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Plex";src:url("../fonts/plex500.woff2") format("woff2");font-weight:500;font-display:swap}
@@ -26,7 +26,7 @@ body.detail .glass-nav{background:rgba(8,9,10,.92)!important;border-bottom:1px s
   backdrop-filter:blur(8px);padding:0!important;box-shadow:none!important}
 body.detail .container{max-width:1180px;padding-inline:clamp(20px,4vw,56px)}
 body.detail .navbar{height:64px;display:flex;align-items:center;gap:34px}
-body.detail .logo a{font:700 26px/1 "Grenze",serif!important;color:var(--bone)!important;
+body.detail .logo a{font:700 26px/1 "Bodoni Moda","Bodoni MT","Didot",Georgia,serif!important;color:var(--bone)!important;
   border:1px solid var(--rule);padding:5px 8px 7px;text-decoration:none!important;letter-spacing:-.01em}
 body.detail .logo a:hover{background:var(--signal);border-color:var(--signal);color:var(--ink-000)!important}
 body.detail .nav-links{gap:26px!important}
@@ -41,7 +41,7 @@ body.detail .mobile-menu a{color:var(--bone)!important;border-color:var(--rule)!
 /* hero */
 body.detail .apple-hero{min-height:0!important;padding:clamp(56px,8vw,104px) 0 56px!important;
   border-bottom:1px solid var(--rule);position:relative!important;overflow:visible!important}
-body.detail h1{font:700 clamp(46px,7vw,92px)/.92 "Grenze",serif!important;color:var(--bone)!important;
+body.detail h1{font:500 clamp(44px,6.6vw,86px)/1.02 "Bodoni Moda","Bodoni MT","Didot",Georgia,serif!important;color:var(--bone)!important;
   letter-spacing:-.015em!important;margin:0 0 12px!important;max-width:16ch}
 body.detail .apple-tagline{font:400 clamp(20px,2.4vw,28px)/1.4 "Garamond",serif!important;
   color:var(--ash)!important;max-width:34ch!important;margin:0 0 20px!important}
@@ -62,7 +62,7 @@ body.detail .apple-hero-image>div{height:auto!important;min-height:220px;transfo
 body.detail .apple-hero-image svg{max-height:230px;width:auto}
 
 /* generic type + inline-style overrides */
-body.detail h2,body.detail h3,body.detail h4{color:var(--bone)!important;font-family:"Grenze",serif!important;font-weight:500!important}
+body.detail h2,body.detail h3,body.detail h4{color:var(--bone)!important;font-family:"Bodoni Moda","Bodoni MT","Didot",Georgia,serif!important;font-weight:500!important}
 body.detail p,body.detail li,body.detail span{color:var(--ash)}
 body.detail strong,body.detail b{color:var(--bone)}
 body.detail a{color:var(--signal-text)!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
@@ -112,7 +112,7 @@ body.detail footer{background:var(--ink-050)!important;color:var(--ash)!importan
 body.detail footer p,body.detail footer div,body.detail footer a{color:var(--mute)!important}
 body.detail footer a:hover{color:var(--signal)!important}
 body.detail footer div[style*="#f2f2f2"]{background:transparent!important}
-body.detail footer .container>div>div:first-child{font-family:"Grenze",serif!important;font-size:22px!important;color:var(--ash)!important}
+body.detail footer .container>div>div:first-child{font-family:"Bodoni Moda","Bodoni MT","Didot",Georgia,serif!important;font-size:22px!important;color:var(--ash)!important}
 
 @media(max-width:720px){
   body.detail .nav-links{display:none!important}

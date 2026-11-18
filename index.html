@@ -21,7 +21,7 @@
 <meta name="twitter:description" content="LLM honeypots, CVE attention tracking, STIX 2.1 tooling.">
 <meta name="twitter:image" content="https://ashishkhar.github.io/portfolio/assets/img/og-card.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/grenze700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bodoni500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plex400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css?v=2">
 <script>document.documentElement.classList.replace('no-js','js')</script>
@@ -143,7 +143,7 @@
           </div>
           <figure class="plate" data-plate="scan" data-art="honeypot">
             <canvas aria-hidden="true"></canvas>
-            <figcaption><span>PLATE 01</span><span>Protocol sessions</span></figcaption>
+            <figcaption><span>PLATE 01 · SMB · RDP · SSH · MSSQL</span><span>Session state held natively</span></figcaption>
           </figure>
         </div>
       </article>
@@ -152,7 +152,7 @@
         <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">vulnsocial.com</span><span class="card__state">live</span></div>
         <figure class="plate" data-plate="diagonal" data-art="feed">
           <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 02</span><span>Live attention ranking</span></figcaption>
+          <figcaption><span>PLATE 02 · PoC momentum · KEV · exploitation</span><span>Ranked, not scored</span></figcaption>
         </figure>
         <div class="card__body">
           <h3 id="p2">VulnSocial</h3>
@@ -166,7 +166,7 @@
         <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">cti/stix2.1/opsin</span><span class="card__state">live · cited</span></div>
         <figure class="plate" data-plate="sweep" data-art="signal">
           <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 03</span><span>STIX 2.1 objects</span></figcaption>
+          <figcaption><span>PLATE 03 · Actor → malware → C2 → victim</span><span>STIX 2.1 relationships</span></figcaption>
         </figure>
         <div class="card__body">
           <h3 id="p3">Operation Sindoor</h3>
@@ -180,7 +180,7 @@
         <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">~/work/insightdocs</span><span class="card__state">source</span></div>
         <figure class="plate" data-plate="sweep" data-art="doc">
           <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 04</span><span>Ingest → retrieve → evaluate</span></figcaption>
+          <figcaption><span>PLATE 04 · Ingest → chunk → embed → retrieve → eval</span><span>Measured at every stage</span></figcaption>
         </figure>
         <div class="card__body">
           <h3 id="p4">InsightDocs</h3>
@@ -195,7 +195,7 @@
         <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">~/work/qr</span><span class="card__state">demo · offline</span></div>
         <figure class="plate" data-plate="spiral" data-art="qr">
           <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 05</span><span>Roles · scans · revocation</span></figcaption>
+          <figcaption><span>PLATE 05 · Admin · user · revoke · scan</span><span>RBAC enforced</span></figcaption>
         </figure>
         <div class="card__body">
           <h3 id="p5">QR management</h3>
@@ -263,20 +263,43 @@
       <h2 id="h-writing">Writing</h2>
       <span class="block__note">Published analysis and manuscripts</span>
     </header>
-    <ul class="writing" data-reveal>
-      <li>
-        <time datetime="2026-11">2026-11</time>
-        <div><a href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Mechanistic interpretability of LLM refusal behaviour ↗</a><p>Editing 0.06% of Qwen's neurons removed 96% of refusals on unseen prompts. <a href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">artifact ↗</a></p></div>
-      </li>
-      <li>
-        <time datetime="2026-05">2026-05</time>
-        <div><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Operation Sindoor cyber escalation ↗</a><p>Threat-intelligence reconstruction, cited in international press.</p></div>
-      </li>
-      <li>
-        <time datetime="2025-11">2025-11</time>
-        <div><a href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Think LLM tokenization is benign? Attackers don't. ↗</a><p>Attack surface introduced by tokenisation.</p></div>
-      </li>
-    </ul>
+    <div class="writing-grid">
+      <article class="post" data-reveal>
+        <a class="post__media" href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/w-refusal.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
+        </a>
+        <div class="post__body">
+          <time datetime="2026-11">2026-11 · Interpretability</time>
+          <h3><a href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Mechanistic interpretability of LLM refusal behaviour</a></h3>
+          <p>Editing 0.06% of Qwen's neurons removed 96% of refusals on unseen prompts.</p>
+          <p class="links"><a href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Read <span aria-hidden="true">↗</span></a><a href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">Artifact <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </article>
+
+      <article class="post" data-reveal>
+        <a class="post__media" href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/w-sindoor.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
+        </a>
+        <div class="post__body">
+          <time datetime="2026-05">2026-05 · Threat intelligence</time>
+          <h3><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Operation Sindoor cyber escalation</a></h3>
+          <p>Actor, malware and campaign reconstruction in STIX 2.1; cited in international press.</p>
+          <p class="links"><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Read <span aria-hidden="true">↗</span></a><a href="projects/stix-visualizer.html">Case study</a></p>
+        </div>
+      </article>
+
+      <article class="post" data-reveal>
+        <a class="post__media" href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <img src="assets/img/w-tokenization.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
+        </a>
+        <div class="post__body">
+          <time datetime="2025-11">2025-11 · LLM security</time>
+          <h3><a href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Think LLM tokenisation is benign? Attackers don't.</a></h3>
+          <p>Attack surface introduced by tokenisation, and what it costs to ignore it.</p>
+          <p class="links"><a href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Read <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section class="block contact" id="contact" aria-labelledby="h-contact">
@@ -355,7 +378,7 @@
 </main>
 
 <footer class="foot">
-  <p><span class="foot__mark">AK</span> © 2026 Ashish Kharbanda · set in Grenze Gotisch, EB Garamond, IBM Plex Mono · built by hand, no framework</p>
+  <p><span class="foot__mark">AK</span> © 2026 Ashish Kharbanda · set in Bodoni Moda, EB Garamond, IBM Plex Mono · built by hand, no framework</p>
   <p><a href="#top">↑ top</a></p>
 </footer>
 
