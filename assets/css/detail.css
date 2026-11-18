@@ -1,0 +1,123 @@
+/* Dark terminal skin for the legacy project detail pages.
+   Loaded last; overrides the old light theme without touching it. */
+@font-face{font-family:"Grenze";src:url("../fonts/grenze500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Grenze";src:url("../fonts/grenze700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Garamond";src:url("../fonts/garamond.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex";src:url("../fonts/plex400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex";src:url("../fonts/plex500.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{
+  --ink-000:#08090A;--ink-050:#0B0D0E;--ink-100:#101315;--ink-200:#161A1C;--ink-300:#1E2325;
+  --rule:#282D2F;--rule-hot:#3D4446;--bone:#F0EBE0;--ash:#B7B1A4;--mute:#948E80;--dim:#8B8576;
+  --signal:#E9C349;--signal-text:#F3D269;--ember:#FFE08A;
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body.detail{
+  background:var(--ink-000)!important;color:var(--bone)!important;
+  font:400 17px/1.65 "Garamond","Iowan Old Style",Georgia,serif!important;
+  background-image:none!important;overflow-x:hidden;
+}
+body.detail::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;
+  background:repeating-linear-gradient(180deg,#000 0 1px,transparent 1px 3px);opacity:.045;mix-blend-mode:multiply}
+body.detail ::selection{background:var(--signal);color:var(--ink-000)}
+body.detail :focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+
+/* nav */
+body.detail .glass-nav{background:rgba(8,9,10,.92)!important;border-bottom:1px solid var(--rule)!important;
+  backdrop-filter:blur(8px);padding:0!important;box-shadow:none!important}
+body.detail .container{max-width:1180px;padding-inline:clamp(20px,4vw,56px)}
+body.detail .navbar{height:64px;display:flex;align-items:center;gap:34px}
+body.detail .logo a{font:700 26px/1 "Grenze",serif!important;color:var(--bone)!important;
+  border:1px solid var(--rule);padding:5px 8px 7px;text-decoration:none!important;letter-spacing:-.01em}
+body.detail .logo a:hover{background:var(--signal);border-color:var(--signal);color:var(--ink-000)!important}
+body.detail .nav-links{gap:26px!important}
+body.detail .nav-links a{font:400 11.5px/1 "Plex",monospace!important;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ash)!important;text-decoration:none!important}
+body.detail .nav-links a:hover{color:var(--signal)!important}
+body.detail .nav-actions{display:none!important}
+body.detail .hamburger .bar{background:var(--ash)!important}
+body.detail .mobile-menu{background:var(--ink-100)!important}
+body.detail .mobile-menu a{color:var(--bone)!important;border-color:var(--rule)!important}
+
+/* hero */
+body.detail .apple-hero{min-height:0!important;padding:clamp(56px,8vw,104px) 0 56px!important;
+  border-bottom:1px solid var(--rule);position:relative!important;overflow:visible!important}
+body.detail h1{font:700 clamp(46px,7vw,92px)/.92 "Grenze",serif!important;color:var(--bone)!important;
+  letter-spacing:-.015em!important;margin:0 0 12px!important;max-width:16ch}
+body.detail .apple-tagline{font:400 clamp(20px,2.4vw,28px)/1.4 "Garamond",serif!important;
+  color:var(--ash)!important;max-width:34ch!important;margin:0 0 20px!important}
+body.detail .apple-description{font-size:17.5px!important;line-height:1.6!important;color:var(--mute)!important;
+  max-width:56ch!important;margin-bottom:28px!important}
+body.detail .apple-links{gap:10px!important;flex-wrap:wrap}
+body.detail .apple-link{display:inline-flex!important;align-items:center;gap:9px;font:500 11.5px/1 "Plex",monospace!important;
+  letter-spacing:.1em;text-transform:uppercase;padding:13px 16px!important;border:1px solid var(--rule-hot);
+  background:var(--ink-050);color:var(--bone)!important;text-decoration:none!important;border-radius:0!important}
+body.detail .apple-link:first-child{background:var(--signal)!important;border-color:var(--signal)!important;color:var(--ink-000)!important}
+body.detail .apple-link:hover{border-color:var(--signal)!important;color:var(--signal)!important;background:var(--ink-100)!important}
+body.detail .apple-link:first-child:hover{background:var(--ember)!important;color:var(--ink-000)!important}
+body.detail .apple-hero-image{position:relative!important;top:auto!important;right:auto!important;width:100%!important;
+  height:auto!important;transform:none!important;margin-top:40px;z-index:1!important}
+body.detail .apple-hero-image>div{height:auto!important;min-height:220px;transform:none!important;
+  background:var(--ink-100)!important;border:1px solid var(--rule)!important;border-radius:0!important;
+  display:grid;place-items:center;padding:20px}
+body.detail .apple-hero-image svg{max-height:230px;width:auto}
+
+/* generic type + inline-style overrides */
+body.detail h2,body.detail h3,body.detail h4{color:var(--bone)!important;font-family:"Grenze",serif!important;font-weight:500!important}
+body.detail p,body.detail li,body.detail span{color:var(--ash)}
+body.detail strong,body.detail b{color:var(--bone)}
+body.detail a{color:var(--signal-text)!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+body.detail a:hover{color:var(--ember)!important}
+body.detail [style*="#1a1a1a"]{color:var(--bone)!important}
+body.detail [style*="#555"]{color:var(--ash)!important}
+body.detail [style*="#0066CC"]{color:var(--signal)!important}
+body.detail [style*="#f5f5f7"],body.detail [style*="#fff"],body.detail [style*="#f8fafc"]{background-color:var(--ink-100)!important}
+body.detail [style*="border-radius"]{border-radius:0!important}
+body.detail .feature-title{background-image:none!important;-webkit-text-fill-color:var(--bone)!important;color:var(--bone)!important}
+
+/* sections */
+body.detail main,body.detail section,body.detail .apple-features,body.detail .apple-hero{background-color:var(--ink-000)!important}
+body.detail section{padding:clamp(48px,6vw,72px) 0;border-bottom:1px solid var(--rule)}
+body.detail body{background:var(--ink-000)!important}
+body.detail .section-headline{font-size:clamp(30px,4vw,44px)!important;color:var(--bone)!important;
+  border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:32px!important}
+body.detail .section-subheadline{font:400 16px/1.6 "Garamond",serif!important;color:var(--mute)!important;max-width:60ch}
+body.detail .feature-block,body.detail .challenge-block,body.detail .tech-column{
+  background:var(--ink-050)!important;border:1px solid var(--rule)!important;border-radius:0!important;
+  padding:22px!important;box-shadow:none!important}
+body.detail .feature-block:hover,body.detail .challenge-block:hover{border-color:var(--rule-hot)!important;transform:none!important}
+body.detail .feature-block h3,body.detail .challenge-block h3{font:500 15px/1.35 "Plex",monospace!important;
+  letter-spacing:.03em;color:var(--bone)!important;text-transform:none}
+body.detail .feature-block p,body.detail .challenge-block p{font-size:16px!important;color:var(--mute)!important}
+body.detail .tech-item{font:400 10.5px/1 "Plex",monospace!important;letter-spacing:.06em;color:var(--mute)!important;
+  border:1px solid var(--rule)!important;border-radius:0!important;padding:6px 8px!important;background:transparent!important}
+body.detail .bar{background:var(--rule)!important}
+
+/* media / vectors */
+body.detail img{border-radius:0!important}
+body.detail svg text{fill:var(--ash)}
+body.detail .doc{background:var(--ink-200)!important;box-shadow:none!important}
+body.detail .doc-line{background:var(--rule-hot)!important}
+body.detail .particle{background:var(--signal)!important}
+body.detail .simon-pad{border-radius:0!important}
+
+/* project pager */
+body.detail .project-navigation{border-top:1px solid var(--rule);padding:28px 0}
+body.detail .prev-project,body.detail .next-project{font:400 11px/1.5 "Plex",monospace!important;
+  letter-spacing:.06em;color:var(--mute)!important;text-decoration:none!important}
+body.detail .prev-project:hover,body.detail .next-project:hover{color:var(--signal)!important}
+
+/* footer */
+body.detail footer{background:var(--ink-050)!important;color:var(--ash)!important;padding:44px 0 40px!important;
+  border-top:1px solid var(--rule);margin-top:56px}
+body.detail footer p,body.detail footer div,body.detail footer a{color:var(--mute)!important}
+body.detail footer a:hover{color:var(--signal)!important}
+body.detail footer div[style*="#f2f2f2"]{background:transparent!important}
+body.detail footer .container>div>div:first-child{font-family:"Grenze",serif!important;font-size:22px!important;color:var(--ash)!important}
+
+@media(max-width:720px){
+  body.detail .nav-links{display:none!important}
+  body.detail h1{font-size:clamp(38px,11vw,56px)!important}
+  body.detail .apple-link{flex:1;justify-content:center}
+}
+
+body.detail .apple-hero-image{display:none!important}
