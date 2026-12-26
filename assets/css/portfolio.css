@@ -1234,9 +1234,32 @@ button {
 
 .human-gallery {
   display: grid;
-  grid-template-columns: 1.14fr 0.86fr 0.86fr 1.14fr;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(10px, 1.25vw, 20px);
   align-items: start;
+}
+
+.human-hero-art {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  margin-bottom: clamp(10px, 1.25vw, 20px);
+  overflow: hidden;
+  background: #f4d9d4;
+  box-shadow: 0 14px 36px rgba(25, 31, 35, 0.08);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+
+.human-hero-art:hover {
+  transform: translateY(-7px) rotate(-0.35deg);
+  box-shadow: 0 24px 50px rgba(25, 31, 35, 0.16);
+}
+
+.human-hero-art img {
+  width: 100%;
+  aspect-ratio: 2.25 / 1;
+  object-fit: cover;
+  mix-blend-mode: multiply;
 }
 
 .human-tile {
@@ -1268,15 +1291,6 @@ button {
 
 .human-tile--wide img {
   aspect-ratio: 0.92 / 1;
-  object-fit: cover;
-}
-
-.human-tile--landscape {
-  grid-column: span 2;
-}
-
-.human-tile--landscape img {
-  aspect-ratio: 1.52 / 1;
   object-fit: cover;
 }
 
@@ -2136,6 +2150,13 @@ button {
     max-width: 31ch;
     margin-top: 18px;
   }
+  .human-hero-art {
+    width: calc(100% - 32px);
+    margin-bottom: 12px;
+  }
+  .human-hero-art img {
+    aspect-ratio: 1.25 / 1;
+  }
   .human-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
@@ -2143,8 +2164,7 @@ button {
   .human-tile {
     box-shadow: 0 9px 24px rgba(25, 31, 35, 0.09);
   }
-  .human-tile--wide,
-  .human-tile--landscape {
+  .human-tile--wide {
     grid-column: span 2;
   }
   .human-tile--wide img {
