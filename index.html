@@ -2,388 +2,1204 @@
 <html lang="en" class="no-js">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ashish Kharbanda — AI Security Researcher</title>
-<meta name="description" content="LLM honeypots, CVE attention tracking, STIX 2.1 tooling. MSc Cyber Security, Southampton. 5.7M attacker requests served. Code, demos and writeups.">
-<link rel="canonical" href="https://ashishkhar.github.io/portfolio/">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#08090A">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ashish Kharbanda · AI Security Researcher &amp; Applied AI Engineer</title>
+<meta name="description" content="AI security researcher and applied AI engineer building LLM honeypots, air-gapped VLM weapon localization on 8×H200s, 3B-20B security models, and VulnSocial.com.">
+<link rel="canonical" href="https://ashish.vulnsocial.com/">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Ashish Kharbanda — AI Security Researcher">
-<meta property="og:description" content="Built an 8-protocol LLM honeypot that served 5.7M attacker requests and caught two campaigns before public reporting.">
-<meta property="og:url" content="https://ashishkhar.github.io/portfolio/">
-<meta property="og:image" content="https://ashishkhar.github.io/portfolio/assets/img/og-card.png">
+<meta property="og:title" content="Ashish Kharbanda · AI Security Researcher &amp; Applied AI Engineer">
+<meta property="og:description" content="Built WireOwned (8-protocol LLM honeypot, 5.7M requests), air-gapped H200 VLM weapon detection, 3B-20B Agentic SOC models, and VulnSocial.com (100k+ views).">
+<meta property="og:url" content="https://ashish.vulnsocial.com/">
+<meta property="og:image" content="https://ashish.vulnsocial.com/assets/img/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ashish Kharbanda — AI security researcher">
+<meta property="og:image:alt" content="Ashish Kharbanda · AI Security Researcher">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ashish Kharbanda — AI Security Researcher">
-<meta name="twitter:description" content="LLM honeypots, CVE attention tracking, STIX 2.1 tooling.">
-<meta name="twitter:image" content="https://ashishkhar.github.io/portfolio/assets/img/og-card.png">
+<meta name="twitter:title" content="Ashish Kharbanda · AI Security Researcher &amp; Applied AI Engineer">
+<meta name="twitter:description" content="8-protocol LLM honeypots, air-gapped H200 VLM detection, 3B-20B security models, and VulnSocial.com.">
+<meta name="twitter:image" content="https://ashish.vulnsocial.com/assets/img/og-card.png">
+
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/bodoni500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plex400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=5">
-<script>document.documentElement.classList.replace('no-js','js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/portfolio.css?v=13">
+
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"https://ashishkhar.github.io/portfolio/#person","name":"Ashish Kharbanda","jobTitle":"AI Security Researcher","description":"AI security researcher building LLM honeypots, security models and CVE intelligence.","url":"https://ashishkhar.github.io/portfolio/","image":"https://ashishkhar.github.io/portfolio/assets/img/portrait-840.webp","email":"mailto:kharbandaashish01@gmail.com","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Southampton"},"knowsAbout":["AI security","Threat intelligence","LLM fine-tuning","Malware analysis","STIX 2.1"],"sameAs":["https://www.linkedin.com/in/ashishkhar","https://github.com/ashishkhar","https://medium.com/@kharbandaashish01"]}}
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://ashish.vulnsocial.com/#person",
+    "name": "Ashish Kharbanda",
+    "jobTitle": "AI Security Researcher | Applied AI Engineer",
+    "description": "AI security researcher and applied AI engineer building LLM systems that face live attackers or run air-gapped: WireOwned 8-protocol LLM honeypot, VLM drone weapon localization on 8xH200s, and 3B-20B security models behind an Agentic SOC.",
+    "url": "https://ashish.vulnsocial.com/",
+    "image": "https://ashish.vulnsocial.com/assets/img/editorial-portrait.webp",
+    "email": "mailto:ashish.kharbanda.csj@gmail.com",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Southampton"
+    },
+    "knowsAbout": [
+      "AI Security",
+      "LLM Honeypots",
+      "Mechanistic Interpretability",
+      "Vision-Language Models",
+      "Agentic SOC",
+      "Threat Intelligence",
+      "STIX 2.1",
+      "Malware Reverse Engineering"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/ashishkhar",
+      "https://medium.com/@kharbandaashish01",
+      "https://vulnsocial.com"
+    ]
+  }
+}
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="grain" aria-hidden="true"></div>
-<div class="scan" aria-hidden="true"></div>
-<div class="vignette" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"><i></i><i></i></div>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="masthead" id="top">
-  <div class="rail">
-    <span class="rail__loc">NAUSS / RIYADH <a href="https://nauss.edu.sa/en" target="_blank" rel="noopener noreferrer">↗</a></span>
-    <span class="rail__coord">24.7136°N 46.6753°E</span>
-    <span class="rail__clock"><time id="clock" datetime="">18 NOV 2026</time> · GMT+3</span>
-    <span class="leds" aria-label="Site status">
-      <span class="led led--live"><i></i>LIVE</span>
-      <span class="led led--queued"><i></i>QUEUED</span>
-      <span class="led led--fault"><i></i>FAULT</span>
-    </span>
-  </div>
-  <nav class="nav" aria-label="Primary">
-    <a class="nav__mark" href="#top" aria-label="AK — Ashish Kharbanda, top of page">AK</a>
-    <ul class="nav__list">
-      <li><a href="#projects" data-cmd="01">work</a></li>
-      <li><a href="#about" data-cmd="02">record</a></li>
-      <li><a href="#writing" data-cmd="03">writing</a></li>
-      <li><a href="#contact" data-cmd="04">contact</a></li>
-      <li><a href="#index" data-cmd="05">index</a></li>
+<!-- ======================================================================
+     MINIMAL APPLE FROSTED NAVIGATION
+     ====================================================================== -->
+<header class="site-header" id="top">
+  <nav class="wrap site-nav" aria-label="Primary">
+    <a class="human-wordmark" href="#top" aria-label="Ashish Kharbanda home">
+      <img src="assets/img/gallery/wordmark.svg" width="205" height="23" alt="Ashish Kharbanda">
+    </a>
+    <ul class="site-nav__links">
+      <li><a href="#projects">Systems</a></li>
+      <li><a href="#writing">Writing</a></li>
+      <li><a href="#about">Record</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
-    <a class="nav__mail" href="mailto:kharbandaashish01@gmail.com">Available for work <span aria-hidden="true">↗</span></a>
+
+    <div class="site-nav__right">
+      <a class="btn btn--primary btn--sm nav-email-btn" href="mailto:ashish.kharbanda.csj@gmail.com" aria-label="Email ashish.kharbanda.csj@gmail.com">
+        <span class="nav-email-btn__full">ashish.kharbanda.csj@gmail.com</span>
+        <span class="nav-email-btn__short">Email ↗</span>
+      </a>
+    </div>
   </nav>
 </header>
 
 <main id="main">
 
-  <section class="hero" aria-labelledby="name">
-    <div class="hero__left">
-      <p class="edition">Vol. 05 · Riyadh · 18 November 2026 · AI security research</p>
-      <h1 class="nameplate" id="name"><span>Ashish</span> <span>Kharbanda</span></h1>
-      <p class="dateline">threat intelligence — llm security — malware reverse engineering</p>
-      <p class="lede">AI security researcher working across threat intelligence and applied machine learning. Current work covers an eight-protocol LLM honeypot, security models for agentic SOC operations, and CVE tooling that surfaces exploitation signals early.</p>
-      <ul class="actions">
-        <li><a class="btn btn--primary" href="mailto:kharbandaashish01@gmail.com">email <span aria-hidden="true">↗</span></a></li>
-        <li><a class="btn" href="resume.pdf" download>cv.pdf <span aria-hidden="true">↓</span></a></li>
-        <li><a class="btn" href="https://github.com/ashishkhar" target="_blank" rel="noopener noreferrer">github <span aria-hidden="true">↗</span></a></li>
-        <li><a class="btn" href="https://www.linkedin.com/in/ashishkhar/" target="_blank" rel="noopener noreferrer">linkedin <span aria-hidden="true">↗</span></a></li>
-      </ul>
-      <p class="statusline">Researcher, <a href="https://nauss.edu.sa/en" target="_blank" rel="noopener noreferrer">NAUSS Riyadh ↗</a> · open to research and FDE roles · Riyadh / Delhi</p>
-    </div>
+  <!-- ====================================================================
+       8-ACT APPLE STUDIO WHITE 3D SHOWCASE
+       Boxless left narrative with interactive `+` capsules synced to the
+       live persistent Three.js hardware stage on the right.
+       ==================================================================== -->
+  <section class="world-section" id="experience-world" aria-label="Interactive 3D Systems and Research Showcase">
+    <div class="world-shell">
 
-    <figure class="pane hero__pane" id="bootpane">
-      <div class="pane__chrome">
-        <span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="pane__path">ashish@nauss: ~/now</span>
-        <button class="pane__skip" id="skip" type="button">skip intro</button>
-      </div>
-      <div class="pane__body">
-        <div class="log" id="log" aria-label="Session log">
-          <p class="log__line"><span class="log__prompt">$</span> <span data-boot="cat ~/role">cat ~/role</span></p>
-          <p class="log__out" data-boot="ai security researcher / applied ai engineer">ai security researcher / applied ai engineer</p>
-          <p class="log__line"><span class="log__prompt">$</span> <span data-boot="ls ~/shipped">ls ~/shipped</span></p>
-          <p class="log__out" data-boot="5 artifacts · 2 live">5 artifacts · 2 live</p>
-          <p class="log__line"><span class="log__prompt">$</span> <span data-boot="uptime">uptime</span></p>
-          <p class="log__out" data-boot="5y: DSCI → CISAI → EY → NAUSS">5y: DSCI → CISAI → EY → NAUSS</p>
-          <p class="log__line"><span class="log__prompt">$</span> <span data-boot="ss -lnt">ss -lnt</span></p>
-          <p class="log__out log__out--hi" data-boot="8 honeypot protocols · 5.7M requests served">8 honeypot protocols · 5.7M requests served</p>
-          <p class="log__line"><span class="log__prompt">$</span> <span data-boot="cat status">cat status</span><span class="caret" aria-hidden="true"></span></p>
-          <p class="log__out log__out--sig" data-boot="READY — research, FDE and speaking">READY — research, FDE and speaking</p>
-        </div>
-        <figure class="portrait">
-          <img src="assets/img/portrait-480.webp" srcset="assets/img/portrait-480.webp 480w, assets/img/portrait-840.webp 840w" sizes="(max-width: 760px) 70vw, 340px" width="840" height="840" alt="Ashish Kharbanda in MSc graduation gown and cap, against a dark curtain.">
-          <canvas id="dots" role="img" aria-label="Dot-matrix rendering of Ashish Kharbanda's portrait, resolving outward from the centre."></canvas>
-          <figcaption>PLATE 01 — SUBJECT: AK · 46×58</figcaption>
-        </figure>
-      </div>
-    </figure>
-    <a class="scrollcue" href="#projects" aria-label="Jump to work">work <span aria-hidden="true">↓</span></a>
-  </section>
+      <!-- LEFT COLUMN: BOXLESS APPLE KEYNOTE RAIL WITH EXPANDABLE CAPSULES -->
+      <div class="narrative-rail">
 
-  <section class="counters" aria-label="Selected figures" data-reveal>
-    <div class="counter"><b class="count" data-count="5700000" data-suffix="M" data-div="1000000">5.7M</b><span>attacker requests served</span></div>
-    <div class="counter"><b class="count" data-count="20" data-suffix="%">20%</b><span>malware unseen by VT / OTX</span></div>
-    <div class="counter"><b class="count" data-count="100" data-suffix="k">100k</b><span>VulnSocial page views</span></div>
-    <div class="counter"><b class="count" data-count="50000">50,000</b><span>devices patched, zero-day RCE</span></div>
-  </section>
-
-  <section class="block" id="projects" aria-labelledby="h-work">
-    <header class="block__head">
-      <span class="numeral" aria-hidden="true">01</span>
-      <h2 id="h-work">Work</h2>
-      <span class="block__note">Selected builds · source or demo where public</span>
-    </header>
-
-    <figure class="plate plate--banner" data-plate="sweep" data-art="signal">
-      <canvas aria-hidden="true"></canvas>
-      <figcaption><span>FIG. 01 — ATTACK SURFACE</span><span>8 protocols · 5.7M requests · 1,200+ samples</span></figcaption>
-    </figure>
-
-    <div class="grid projects">
-
-      <article class="card card--wide" data-reveal>
-        <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">~/work/wireowned</span><span class="card__state">internal · 3 sites</span></div>
-        <div class="card__split">
-          <div class="card__body">
-            <h3 id="p1">WireOwned</h3>
-            <p>A native-protocol LLM honeypot covering eight services, including SMB and RDP. Protocol implementations hold session state and fingerprinting; the model writes only the content an attacker reads.</p>
-            <ul class="points">
-              <li>Fingerprinted by Nmap as real servers</li>
-              <li>1,200+ malware samples collected</li>
-              <li>Deployment cost reduced from $300k to $5k</li>
-            </ul>
-            <p class="chips"><span>SMB</span><span>RDP</span><span>LLM</span><span>Python</span></p>
-            <p class="links"><span class="note">Internal research deployment</span></p>
+        <!-- ACT 00 · HERO -->
+        <article class="chapter is-active" data-chapter="0" id="hero-chapter">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar chapter-kicker__bar--emerald" aria-hidden="true"></span>
+            <span>Curious Problem Solver</span>
           </div>
-          <figure class="plate" data-plate="scan" data-art="honeypot" data-live="1">
-            <canvas aria-hidden="true"></canvas>
-            <figcaption><span>PLATE 01 · SMB · RDP · SSH · MSSQL</span><span>Session state held natively</span></figcaption>
-          </figure>
+
+          <h1 class="hero__title" id="hero-name">
+            Ashish
+            <span class="hero__surname">Kharbanda</span>
+          </h1>
+
+          <p class="hero__role">AI security research and applied AI R&amp;D</p>
+
+          <p class="hero__thesis">
+            I like pulling hard problems apart until a <strong>simpler, leaner, or more honest</strong> way to solve them shows up. Right now that means building <strong>AI security systems that hold up in the real world</strong>, from deceiving live attackers and reading aerial feeds to understanding why models refuse.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">Explore Systems ↓</a>
+            <a class="btn btn--ghost" href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">VulnSocial.com ↗</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/ashishkhar/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+
+          <div class="hero-metrics-strip" aria-label="Verified impact metrics">
+            <div class="stat-naked">
+              <span class="stat-naked__val stat-naked__val--gold" data-count="5.7" data-decimals="1" data-suffix="M">5.7M</span>
+              <span class="stat-naked__label">Attacker requests · 96.3% non-LLM</span>
+            </div>
+            <div class="stat-naked">
+              <span class="stat-naked__val stat-naked__val--emerald" data-count="20" data-suffix="%">20%</span>
+              <span class="stat-naked__label">Malware unseen by VT / OTX / Resecurity</span>
+            </div>
+            <div class="stat-naked">
+              <span class="stat-naked__val" data-count="100" data-suffix="k+">100k+</span>
+              <span class="stat-naked__label">VulnSocial.com organic views</span>
+            </div>
+            <div class="stat-naked">
+              <span class="stat-naked__val" data-count="50000" data-suffix="+">50,000+</span>
+              <span class="stat-naked__label">IoT units patched · Zero-day RCE</span>
+            </div>
+          </div>
+
+          <p class="hero__footnote">
+            <span>MSc Southampton (top of cohort)</span>
+            <span>·</span>
+            <span>Taught OSINT to <a href="https://www.interpol.int" target="_blank" rel="noopener noreferrer">INTERPOL ↗</a></span>
+            <span>·</span>
+            <span><a href="mailto:ashish.kharbanda.csj@gmail.com">ashish.kharbanda.csj@gmail.com</a></span>
+          </p>
+
+          <!-- Mobile-only razor-sharp native Retina Journey So Far path (3D carousel above stays large & clean) -->
+          <div class="mobile-journey" aria-label="Journey so far">
+            <div class="mobile-journey__head">
+              <span class="mobile-journey__kicker">Journey so far</span>
+              <span class="mobile-journey__hint">Tap to explore</span>
+            </div>
+            <ol class="mobile-journey__list">
+              <li>
+                <button class="mj-row" type="button" data-jump-act="5">
+                  <span class="mj-step">01</span>
+                  <span class="mj-copy"><strong>SOC</strong><span>Frontline triage &amp; forensics</span></span>
+                </button>
+              </li>
+              <li>
+                <button class="mj-row" type="button" data-jump-act="5">
+                  <span class="mj-step">02</span>
+                  <span class="mj-copy"><strong>Nmap Automation</strong><span>Semantic banner &amp; parser synthesis</span></span>
+                </button>
+              </li>
+              <li>
+                <a class="mj-row mj-row--link" href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">
+                  <span class="mj-step">03</span>
+                  <span class="mj-copy"><strong>VulnSocial</strong><span>Trending CVEs for your stack</span></span>
+                  <span class="mj-badge">vulnsocial.com ↗</span>
+                </a>
+              </li>
+              <li>
+                <div class="mj-row mj-row--static">
+                  <span class="mj-step">04</span>
+                  <span class="mj-copy"><strong>SOCMINT Automation</strong><span>OSINT feeds &amp; STIX 2.1 graphs</span></span>
+                </div>
+              </li>
+              <li>
+                <button class="mj-row" type="button" data-jump-act="3">
+                  <span class="mj-step">05</span>
+                  <span class="mj-copy"><strong>AI SOC</strong><span>Autonomous triage &amp; guardrails</span></span>
+                </button>
+              </li>
+              <li>
+                <button class="mj-row" type="button" data-jump-act="1">
+                  <span class="mj-step">06</span>
+                  <span class="mj-copy"><strong>AI Honeypots</strong><span>WireOwned · LLM mimicking OS</span></span>
+                </button>
+              </li>
+              <li>
+                <button class="mj-row" type="button" data-jump-act="2">
+                  <span class="mj-step">07</span>
+                  <span class="mj-copy"><strong>Weapon Detection</strong><span>Zero-shot VLM to 60 FPS loop</span></span>
+                </button>
+              </li>
+              <li>
+                <button class="mj-row" type="button" data-jump-act="2">
+                  <span class="mj-step">08</span>
+                  <span class="mj-copy"><strong>Drone Aerial Vision</strong><span>Paired RGB &amp; FLIR perception</span></span>
+                </button>
+              </li>
+              <li>
+                <button class="mj-row mj-row--now" type="button" data-jump-act="7">
+                  <span class="mj-step mj-step--now">NOW</span>
+                  <span class="mj-copy"><strong>Mechanistic Interpretability</strong><span>Currently researching · Layer 23</span></span>
+                  <span class="mj-badge mj-badge--now">Research</span>
+                </button>
+              </li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- ACT 01 · WIREOWNED (NAUSS) -->
+        <article class="chapter" data-chapter="1" id="projects">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar chapter-kicker__bar--emerald" aria-hidden="true"></span>
+            <span>01 · NAUSS · June 2026 to Present</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            WireOwned.
+            <span class="muted">LLM-based honeypot</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Started with a simple question: <strong>what is an LLM actually great at, and how do we limit it strictly to the non-deterministic parts?</strong> Answering that question protocol by protocol became WireOwned.
+          </p>
+
+          <ol class="key-points">
+            <li>
+              <span class="key-points__num">01</span>
+              <span><strong>Replaced the server with an LLM.</strong> Mimics a live Linux or Windows OS across 8 protocols, including binary SMB and RDP.</span>
+            </li>
+            <li>
+              <span class="key-points__num">02</span>
+              <span><strong>Reduced cost.</strong> Dropped commercial deception spend from <strong>$300k to $5k</strong> (saving <strong>$1M+</strong>) with 96.3% of traffic served locally.</span>
+            </li>
+            <li>
+              <span class="key-points__num">03</span>
+              <span><strong>Your setup is now your prompt.</strong> Slashed setup and customization cost by defining the entire OS persona through a prompt instead of maintaining server images.</span>
+            </li>
+          </ol>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="0.06" data-cam-zoom="0.93">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Code-Owned Binary Core &amp; CS30 Decoy</span>
+                  <span class="exp-trigger__kw">5.7M Reqs · SMB · RDP · Qwen3.5-27B</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--emerald">3D Synced · Live CS30 Trap</span>
+                    <p>Real protocol code owns binary framing, credits, sequence numbers, and SYN-ACK fingerprints across <strong>SMB, RDP, SSH, HTTP, MySQL, MQTT, SMTP, and POP3</strong>. <strong>Qwen3.5-27B</strong> writes only allowed content fields while the encoder strips everything else.</p>
+                    <p>Handled <strong>5.7M attacker requests</strong> across 7 strategic sites (<strong>96.3% non-LLM</strong>) and passed Nmap and active service probes with zero honeypot labels across Linux and Windows personas as an isolated <strong>CS30-style gateway decoy</strong>.</p>
+                    <p class="chips">
+                      <span class="chip">SMB / RDP</span>
+                      <span class="chip">8 Protocols</span>
+                      <span class="chip">Qwen3.5-27B</span>
+                      <span class="chip">Full PCAP</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="0.22" data-cam-elev="0.06" data-cam-zoom="0.94">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Faraday Containment &amp; WORM Vault</span>
+                  <span class="exp-trigger__kw">1,200+ Samples · 20% VT Unseen</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note">3D Synced · Trap Cutaway &amp; WORM Diode</span>
+                    <p>Two-pass recursive payload containment routes captured samples across a one-way optical diode into an off-host write-only <strong>WORM quarantine vault</strong>.</p>
+                    <p>Collected <strong>1,200+ malware samples</strong> (<strong>20% unseen</strong> by VirusTotal, OTX, and Resecurity) and flagged <strong>RondoDox</strong> and <strong>toll-fraud (JOMANGY)</strong> campaigns <strong>2 weeks before public reporting</strong>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-cam-azim="-0.18" data-cam-zoom="0.96">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Field Deployment &amp; Architecture</span>
+                  <span class="exp-trigger__kw">7 Sites · 14 Services · $1M+ Saved</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <p>Deployed across <strong>7 strategic sites</strong> running 14 services on Linux and Windows host personas. Serving <strong>96.3%</strong> of turns from local and audited stores fires LLM inference only on novel attacker commands, cutting deployment spend from <strong>$300k to $5k</strong>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ACT 02 · DRONE & CCTV WEAPON LOCALIZATION (NAUSS) -->
+        <article class="chapter" data-chapter="2" id="act-drone">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar" aria-hidden="true"></span>
+            <span>02 · NAUSS · Air-Gapped 8×H200</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            Zero-Shot Aerial Vision.
+            <span class="muted">Drone &amp; CCTV weapon detection</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Labelling thousands of aerial RGB and thermal frames by hand never scales. We asked: <strong>can air-gapped frontier VLMs label live feeds themselves and distill a fast 60 FPS detector every hour?</strong>
+          </p>
+
+          <div class="chapter-metrics">
+            <div class="cmetric">
+              <span class="cmetric__v">60 FPS</span>
+              <span class="cmetric__k">Hourly distilled</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">397B</span>
+              <span class="cmetric__k">Max frontier VLM</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">9,201</span>
+              <span class="cmetric__k">Real RGB &amp; IR frames</span>
+            </div>
+          </div>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="-0.10" data-cam-zoom="0.93">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">RGB Optic 1080p Distillation Loop</span>
+                  <span class="exp-trigger__kw">Zero Labels · vLLM · FP8</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note">3D Synced · RGB Optic 1080p</span>
+                    <p>Air-gapped VLM teacher agents on <strong>8×H200</strong> clusters automatically label incoming camera feeds and re-distill a lightweight <strong>60 FPS</strong> student model every hour with zero human annotation bottleneck.</p>
+                    <p class="chips">
+                      <span class="chip">8×H200 FP8</span>
+                      <span class="chip">vLLM</span>
+                      <span class="chip">Hourly Distillation</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="0.10" data-cam-elev="-0.04" data-cam-zoom="0.98">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Thermal IR (FLIR) Frontier VLM Benchmark</span>
+                  <span class="exp-trigger__kw">14,198 Boxes · Paired RGB &amp; IR</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--crimson">3D Synced · Thermal IR (FLIR)</span>
+                    <p>Led the <strong>first systematic study of frontier VLMs</strong> (Qwen3.5-397B-A17B, GLM-5.3-Flash, Florence-2, SAM 3.1, OWLv2, Grounding DINO, YOLO-World) across <strong>14,198 weapon boxes</strong> in paired drone RGB (1080p) and thermal IR (640×480).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-cam-azim="-0.22" data-cam-zoom="0.96">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Air-Gapped No-Code Agent Builder</span>
+                  <span class="exp-trigger__kw">LangGraph · RAG · Cron</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <p>Shipped an internal on-premises agent builder combining <strong>LangGraph</strong>, RAG, persistent <strong>LLM-wiki memory</strong>, and scheduled cron jobs for business and training teams.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ACT 03 · AGENTIC SOC & 3B-20B MODELS -->
+        <article class="chapter" data-chapter="3" id="act-siem">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar chapter-kicker__bar--emerald" aria-hidden="true"></span>
+            <span>03 · Enterprise Security AI · Feb to June 2026</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            Agentic SOC.
+            <span class="muted">Autonomous SIEM &amp; SOAR triage</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Handing live security actions straight to an LLM is reckless. The real problem was encoding <strong>real analyst SOPs into domain models while wrapping every action in deterministic guardrails.</strong>
+          </p>
+
+          <div class="chapter-metrics">
+            <div class="cmetric">
+              <span class="cmetric__v">3B · 7B · 20B</span>
+              <span class="cmetric__k">Custom SFT + RL</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">200 EPS</span>
+              <span class="cmetric__k">Critical alert RCA</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">40k CoT</span>
+              <span class="cmetric__k">Analyst SOP set</span>
+            </div>
+          </div>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="-0.28" data-cam-zoom="0.92">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">3B / 7B / 20B Domain Model Training</span>
+                  <span class="exp-trigger__kw">A100 · B300 · Custom Tokenizer</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--emerald">3D Synced · B300 Rack &amp; Live SIEM</span>
+                    <p>Trained domain-specific security models (<strong>3B, 7B, and 20B</strong>) hands-on across <strong>NVIDIA A100 and B300</strong> clusters with a custom security tokenizer, supervised fine-tuning (SFT), and RL alignment.</p>
+                    <p class="chips">
+                      <span class="chip">A100 / B300</span>
+                      <span class="chip">Custom Tokenizer</span>
+                      <span class="chip">SFT &amp; RL</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="0.06" data-cam-zoom="0.94">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Guardrail Validation Harness</span>
+                  <span class="exp-trigger__kw">Blocks Unsafe SOAR Actions</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--crimson">3D Synced · Guardrail Intercept Active</span>
+                    <p>Deterministic policy harnesses inspect every proposed containment command before it reaches production, intercepting hallucinated or high-blast-radius actions (such as isolating a Domain Controller) and escalating cleanly to a human analyst.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-cam-azim="0.22" data-cam-zoom="0.94">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">4-Layer Graph Memory &amp; 40k SOP CoT</span>
+                  <span class="exp-trigger__kw">5 Agents · 200 Critical EPS</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <p>Converted real analyst SOPs into a <strong>40k-sample chain-of-thought dataset</strong> training 5 specialized agents for root-cause analysis at <strong>200 critical events/sec</strong> over <strong>episodic, procedural, semantic, and temporal</strong> graph memory.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ACT 04 · VULNSOCIAL.COM -->
+        <article class="chapter" data-chapter="4" id="act-vulnsocial">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar chapter-kicker__bar--crimson" aria-hidden="true"></span>
+            <span>04 · Solo Product · Live</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            VulnSocial.
+            <span class="muted">Live CVE attention engine</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Static CVSS treats a theoretical 9.8 the same as a 5.5 being exploited right now. I asked: <strong>what happens if you rank vulnerabilities by live PoC momentum and attacker attention instead?</strong>
+          </p>
+
+          <div class="chapter-metrics">
+            <div class="cmetric">
+              <span class="cmetric__v">100k+</span>
+              <span class="cmetric__k">Page views</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">164k+</span>
+              <span class="cmetric__k">OSINT signals</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">7-30 Days</span>
+              <span class="cmetric__k">Pre-CISA KEV</span>
+            </div>
+          </div>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="0.08" data-cam-zoom="0.93">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">AI Signal Classification &amp; CPE Feed</span>
+                  <span class="exp-trigger__kw">5 Operational Buckets · 30d Decay</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--crimson">3D Synced · Live Attention Relief</span>
+                    <p>Ingests <strong>49,000+ CVEs</strong> and <strong>164,000+ OSINT signals</strong>, classifying every event into <strong>Disclosure, Exploitation, PoC, Patch, or General</strong> scoped to your product version or industry.</p>
+                    <p class="chips">
+                      <span class="chip">OSINT Pipeline</span>
+                      <span class="chip">CPE Filtering</span>
+                      <span class="chip">CISA KEV</span>
+                      <span class="chip">PostgreSQL</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="-0.16" data-cam-elev="0.08" data-cam-zoom="0.94">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Predictive Early Warning vs Static CVSS</span>
+                  <span class="exp-trigger__kw">~70% Accuracy · 1/10th Data</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note">3D Synced · Static CVSS Noise Comparison</span>
+                    <p>Extends my CISAI predictive vulnerability research that flagged mass-exploited CVEs <strong>7-30 days before CISA KEV</strong> from social momentum alone (~70% forecasting accuracy using 1/10th the volume of commercial threat feeds).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">Open VulnSocial.com ↗</a>
+            <a class="link-arrow" href="projects/vulnsocial.html">Read case study →</a>
+          </div>
+        </article>
+
+        <!-- ACT 05 · CISAI MULTI-AGENT SOC & SEMANTIC NMAP -->
+        <article class="chapter" data-chapter="5" id="act-nmap">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar" aria-hidden="true"></span>
+            <span>05 · CISAI · Delhi · Jan 2025 to Feb 2026</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            Semantic Nmap &amp; SOC.
+            <span class="muted">Banner clustering &amp; multi-agent triage</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Nmap leaves roughly <strong>28% of service banners unmatched</strong> because fixed regexes miss unseen formats. Grouping banners by meaning first, then having LLMs write and validate the parsers, closed that gap.
+          </p>
+
+          <div class="chapter-metrics">
+            <div class="cmetric">
+              <span class="cmetric__v">+61%</span>
+              <span class="cmetric__k">Services identified</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">-60%</span>
+              <span class="cmetric__k">Analyst triage time</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">-30% / -35%</span>
+              <span class="cmetric__k">Analysts / FP rate</span>
+            </div>
+          </div>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="0.16" data-cam-zoom="0.93">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Semantic Banner Clustering &amp; PCRE/CPE</span>
+                  <span class="exp-trigger__kw">TF-IDF · DBSCAN · +61%</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note">3D Synced · DBSCAN Clusters (+61%)</span>
+                    <p>Trained an open-weight semantic model to cluster Nmap’s 28% unmatched banners, paired <strong>TF-IDF + DBSCAN</strong> for vendor matching, and had LLMs author and validate custom PCRE/CPE parsers.</p>
+                    <p class="chips">
+                      <span class="chip">TF-IDF / DBSCAN</span>
+                      <span class="chip">Nmap PCRE/CPE</span>
+                      <span class="chip">Open-Weight LLMs</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="-0.16" data-cam-zoom="0.95">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">MCP &amp; A2A Multi-Agent SOC</span>
+                  <span class="exp-trigger__kw">LangChain · Analyst-Verified</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note">3D Synced · Raw Banner Ingestion</span>
+                    <p>Engineered a multi-agent SOC framework (<strong>MCP, A2A, LangChain</strong>) where agents correlate and enrich telemetry while analysts verify verdicts, requiring <strong>30% fewer analysts</strong> and cutting false positives <strong>35%</strong>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://github.com/ashishkhar/reasoning-agents-framework" target="_blank" rel="noopener noreferrer">reasoning-agents repo ↗</a>
+          </div>
+        </article>
+
+        <!-- ACT 06 · DSCI IoT ZERO-DAY RCE -->
+        <article class="chapter" data-chapter="6" id="act-iot">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar chapter-kicker__bar--crimson" aria-hidden="true"></span>
+            <span>06 · DSCI (NASSCOM) · Delhi · Jan to July 2023</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            IoT Zero-Day RCE.
+            <span class="muted">Embedded firmware vulnerability research</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Embedded devices often trust requests simply because they look internal. Pulling apart the firmware on a widely deployed IoT unit uncovered <strong>three missing auth checks that chained straight into remote code execution.</strong>
+          </p>
+
+          <div class="chapter-metrics">
+            <div class="cmetric">
+              <span class="cmetric__v">50,000+</span>
+              <span class="cmetric__k">Units patched</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">10+</span>
+              <span class="cmetric__k">Malware (Ghidra)</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">5</span>
+              <span class="cmetric__k">National advisories</span>
+            </div>
+          </div>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="0.12" data-cam-zoom="0.91">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Unauthenticated Firmware Exploit Path</span>
+                  <span class="exp-trigger__kw">CWE-306 · CWE-639 · CWE-862</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--crimson">3D Synced · Live Exploit Trace</span>
+                    <p>Chained missing authentication (<strong>CWE-306</strong>), authorization bypass (<strong>CWE-639</strong>), and missing access control (<strong>CWE-862</strong>) into unauthenticated remote code execution on production IoT firmware.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="-0.14" data-cam-zoom="0.92">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Fleet Patch &amp; Ghidra Malware Reversing</span>
+                  <span class="exp-trigger__kw">50k+ Patched · 5 Advisories</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--emerald">3D Synced · Patched Auth Barrier</span>
+                    <p>Coordinated disclosure led to firmware patches deployed across <strong>50,000+ units</strong>. Also reverse-engineered <strong>10+ malware binaries</strong> statically in <strong>Ghidra</strong> and dynamically in isolated labs for 5 national DSCI threat advisories.</p>
+                    <p class="chips">
+                      <span class="chip">Ghidra</span>
+                      <span class="chip">IoT Firmware</span>
+                      <span class="chip">Threat Advisories</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://dsci.in/advisory/threat-intel" target="_blank" rel="noopener noreferrer">DSCI Threat Advisories ↗</a>
+            <a class="link-arrow" href="https://dsci.in" target="_blank" rel="noopener noreferrer">DSCI (NASSCOM) ↗</a>
+          </div>
+        </article>
+
+        <!-- ACT 07 · MECHANISTIC INTERPRETABILITY OF LLM REFUSAL -->
+        <article class="chapter" data-chapter="7" id="act-interp">
+          <div class="chapter-kicker">
+            <span class="chapter-kicker__bar" aria-hidden="true"></span>
+            <span>07 · Mechanistic Interpretability · Published + Artifact</span>
+          </div>
+
+          <h2 class="chapter-headline">
+            Layer 23.
+            <span class="muted">Mechanistic interpretability of LLM refusal</span>
+          </h2>
+
+          <p class="chapter-lead">
+            Instead of treating model safety as a black box, I asked: <strong>where inside the weights does an LLM actually decide to say no?</strong> Isolating one linear axis showed just <strong>0.06% of neurons</strong> drive 96% of refusals.
+          </p>
+
+          <div class="chapter-metrics">
+            <div class="cmetric">
+              <span class="cmetric__v">0.06%</span>
+              <span class="cmetric__k">Neurons edited</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">96%</span>
+              <span class="cmetric__k">Refusals removed</span>
+            </div>
+            <div class="cmetric">
+              <span class="cmetric__v">Layer 23</span>
+              <span class="cmetric__k">Refusal axis u</span>
+            </div>
+          </div>
+
+          <div class="exp-stack" data-accordion-group>
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="0" data-cam-azim="-0.12" data-cam-zoom="0.94">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Residual Stream Direction Localization</span>
+                  <span class="exp-trigger__kw">Qwen · u = bomb - pie</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note">3D Synced · Baseline Qwen Hyperplane</span>
+                    <p>Extracted the linear refusal direction across Qwen’s hidden residual stream and isolated the sparse neuron subset governing safety refusal activation at <strong>Layer 23</strong>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-item">
+              <button class="exp-trigger" type="button" data-expand-trigger aria-expanded="false" data-act-mode="1" data-cam-azim="0.18" data-cam-elev="0.06" data-cam-zoom="0.92">
+                <span class="exp-trigger__main">
+                  <span class="exp-trigger__title">Orthogonal Projection Ablation</span>
+                  <span class="exp-trigger__kw">96% Drop · Benign Utility Intact</span>
+                </span>
+                <span class="exp-plus" aria-hidden="true"></span>
+              </button>
+              <div class="exp-panel">
+                <div class="exp-panel__wrap">
+                  <div class="exp-panel__body">
+                    <span class="exp-sync-note exp-sync-note--crimson">3D Synced · 0.06% Neurons Ablated</span>
+                    <p>Projecting hidden activations orthogonally off the refusal hyperplane removes <strong>96% of refusals</strong> on unseen harmful prompts while keeping general reasoning and benign completions completely intact.</p>
+                    <p class="chips">
+                      <span class="chip">Qwen</span>
+                      <span class="chip">Residual Stream</span>
+                      <span class="chip">Activation Ablation</span>
+                      <span class="chip">LLM Safety</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Read on Medium ↗</a>
+            <a class="link-arrow" href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">Interactive artifact ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- RIGHT COLUMN: PERSISTENT APPLE WHITE GALLERY THREE.JS STAGE -->
+      <aside class="world-sticky" aria-label="3D hardware showcase stage">
+        <!-- DOCKED HORIZONTAL APPLE SEGMENTED TIMELINE SCRUBBER -->
+        <nav class="timeline-rail" aria-label="Jump to 3D system">
+          <button class="timeline-btn is-active" type="button" data-jump="0" aria-current="step"><span class="timeline-btn__num">00</span><span>Intro</span></button>
+          <button class="timeline-btn" type="button" data-jump="1"><span class="timeline-btn__num">01</span><span>WireOwned</span></button>
+          <button class="timeline-btn" type="button" data-jump="2"><span class="timeline-btn__num">02</span><span>Drone IR</span></button>
+          <button class="timeline-btn" type="button" data-jump="3"><span class="timeline-btn__num">03</span><span>SIEM SOC</span></button>
+          <button class="timeline-btn" type="button" data-jump="4"><span class="timeline-btn__num">04</span><span>VulnSocial</span></button>
+          <button class="timeline-btn" type="button" data-jump="5"><span class="timeline-btn__num">05</span><span>Nmap SOC</span></button>
+          <button class="timeline-btn" type="button" data-jump="6"><span class="timeline-btn__num">06</span><span>IoT 0-Day</span></button>
+          <button class="timeline-btn" type="button" data-jump="7"><span class="timeline-btn__num">07</span><span>Layer 23</span></button>
+          <div class="timeline-track" aria-hidden="true"><div class="timeline-fill" id="timeline-fill"></div></div>
+        </nav>
+
+        <div class="world-stage" id="world-stage">
+          <canvas id="world-canvas" tabindex="0" aria-describedby="world-canvas-help" aria-label="Interactive 3D stage morphing across 8 AI security hardware and research assemblies as you scroll. Drag to orbit."></canvas>
+          <span class="sr-only" id="world-canvas-help">Drag to orbit the stage. Use the timeline buttons to move between systems, or use Reset to return to the default view.</span>
+
+          <div class="stage-hud-top">
+            <span class="stage-tag">
+              <span class="stage-tag__bar" aria-hidden="true"></span>
+              <span id="hud-plate">00 / 07 · JOURNEY SO FAR</span>
+            </span>
+            <span class="stage-hint">Scroll to morph · Drag to orbit</span>
+          </div>
+
+          <div class="stage-hud-bottom">
+            <div class="stage-modes is-empty" id="hud-modes"></div>
+            <div class="stage-tools">
+              <button class="hud-icon-btn" type="button" id="hud-reset" aria-label="Reset 3D view">Reset</button>
+              <button class="hud-icon-btn" type="button" id="hud-focus" aria-pressed="false" aria-label="Expand 3D view">Expand ⤢</button>
+            </div>
+          </div>
         </div>
-      </article>
+      </aside>
 
-      <article class="card card--half" data-reveal>
-        <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">vulnsocial.com</span><span class="card__state">live</span></div>
-        <figure class="plate plate--shot">
-          <img src="assets/img/vulnsocial.webp" width="1400" height="487" loading="lazy" decoding="async" alt="VulnSocial interface showing a ranked CVE feed with severity badges.">
-          <figcaption><span>PLATE 02 · Ranked feed</span><span>vulnsocial.com</span></figcaption>
-        </figure>
-        <div class="card__body">
-          <h3 id="p2">VulnSocial</h3>
-          <p>A vulnerability attention tracker. Ranks CVEs affecting a chosen product or sector by proof-of-concept momentum, active exploitation and CISA KEV additions rather than static severity.</p>
-          <p class="chips"><span>49k CVEs</span><span>164k signals</span><span>Ranking</span></p>
-          <p class="links"><a href="projects/vulnsocial.html">Case study <span aria-hidden="true">→</span></a><a href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a><span class="note">100k views</span></p>
-        </div>
-      </article>
-
-      <article class="card card--half" data-reveal>
-        <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">cti/stix2.1/opsin</span><span class="card__state">live · cited</span></div>
-        <figure class="plate" data-plate="radial" data-art="graph">
-          <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 03 · Actor → malware → C2 → victim</span><span>STIX 2.1 relationships</span></figcaption>
-        </figure>
-        <div class="card__body">
-          <h3 id="p3">Operation Sindoor</h3>
-          <p>A threat-intelligence pipeline that converts unstructured reporting into standardised STIX 2.1 objects and a navigable attack graph.</p>
-          <p class="chips"><span>NLP</span><span>D3</span><span>TAXII</span></p>
-          <p class="links"><a href="https://ashishkhar.github.io/CTI-STIX2.1-OPSIN/" target="_blank" rel="noopener noreferrer">Visualiser <span aria-hidden="true">↗</span></a><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Report <span aria-hidden="true">↗</span></a><a href="projects/stix-visualizer.html">Case study</a></p>
-        </div>
-      </article>
-
-      <article class="card card--half" data-reveal>
-        <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">~/work/insightdocs</span><span class="card__state">source</span></div>
-        <figure class="plate" data-plate="sweep" data-art="doc">
-          <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 04 · Ingest → chunk → embed → retrieve → eval</span><span>Measured at every stage</span></figcaption>
-        </figure>
-        <div class="card__body">
-          <h3 id="p4">InsightDocs</h3>
-          <p>A retrieval-augmented generation pipeline built end to end: ingestion, chunking, embeddings, hybrid retrieval and evaluation. The work centred on where retrieval fails, not on the interface.</p>
-          <p class="chips"><span>Python</span><span>pgvector</span><span>FAISS</span><span>Evaluation</span></p>
-          <p class="links"><a href="https://github.com/ashishkhar/InsightDocs" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a><a href="projects/insightdocs.html">Case study</a></p>
-          <p class="note">Runs locally · no public demo</p>
-        </div>
-      </article>
-
-      <article class="card card--half" data-reveal>
-        <div class="card__chrome"><span class="pane__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pane__path">~/work/qr</span><span class="card__state">demo · offline</span></div>
-        <figure class="plate" data-plate="spiral" data-art="qr">
-          <canvas aria-hidden="true"></canvas>
-          <figcaption><span>PLATE 05 · Admin · user · revoke · scan</span><span>RBAC enforced</span></figcaption>
-        </figure>
-        <div class="card__body">
-          <h3 id="p5">QR management</h3>
-          <p>A QR code management platform with administrative and end-user roles, covering generation, revocation and scan analytics.</p>
-          <p class="chips"><span>Flask</span><span>JWT</span><span>RBAC</span></p>
-          <p class="links"><a href="http://69.62.84.5:3000/login" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">↗</span></a><span class="note">Unreachable 18 Nov 2026</span></p>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="also" data-reveal>
-      <h3 class="also__head">Also shipped</h3>
-      <ul class="also__list">
-        <li><a href="https://github.com/ashishkhar/ai-soc-0.1" target="_blank" rel="noopener noreferrer">Agentic SOC harness</a><span>ai-soc-0.1 · <a href="https://github.com/ashishkhar/ai-soc-0.1" target="_blank" rel="noopener noreferrer">repo ↗</a></span></li>
-        <li><a href="https://github.com/ashishkhar/reasoning-agents-framework" target="_blank" rel="noopener noreferrer">Reasoning agents framework</a><span>A2A + MCP · repo ↗</span></li>
-        <li><a href="projects/cve-dashboard.html">CVE analysis dashboard</a><span>scoring · <a href="https://ashishkhar-cve-analysis-dashboard-cve-details-jrsajx.streamlit.app" target="_blank" rel="noopener noreferrer">dashboard ↗</a> · repo removed</span></li>
-        <li><a href="projects/insightdocs.html">InsightDocs build notes</a><span>chunking · hybrid retrieval · eval harness</span></li>
-        <li><a href="http://69.62.84.5:8002/" target="_blank" rel="noopener noreferrer">Grospi voice assistant</a><span>avatar + ASR + RAG · host down</span></li>
-        <li><a href="https://github.com/ashishkhar/CTI-STIX2.1-OPSIN" target="_blank" rel="noopener noreferrer">STIX 2.1 pipeline</a><span>ingest → STIX objects · repo ↗</span></li>
-      </ul>
     </div>
   </section>
 
-  <section class="block" id="about" aria-labelledby="h-record">
-    <header class="block__head">
-      <span class="numeral" aria-hidden="true">02</span>
-      <h2 id="h-record">Record</h2>
-      <span class="block__note">One line per post · most recent first</span>
-    </header>
-
-    <ol class="record" data-reveal>
-      <li><time datetime="2026-06">2026-06 → now</time><span class="record__role">Researcher</span><a href="https://nauss.edu.sa/en" target="_blank" rel="noopener noreferrer">NAUSS, Riyadh ↗</a><span class="record__note">LLM honeypot, VLM weapon detection; INTERPOL OSINT course</span></li>
-      <li><time datetime="2026-02">2026-02 → 06</time><span class="record__role">Senior Consultant, AI Security</span><a href="https://www.ey.com/en_gl" target="_blank" rel="noopener noreferrer">EY, Noida ↗</a><span class="record__note">Led five engineers; agentic SOC and 3B–20B security models</span></li>
-      <li><time datetime="2025-01">2025-01 → 2026-02</time><span class="record__role">Researcher</span><span class="record__org">CISAI, Delhi</span><span class="record__note">CVE exploitation flagged 7–30 days before CISA KEV; multi-agent SOC</span></li>
-      <li><time datetime="2023-01">2023-01 → 07</time><span class="record__role">Threat Intelligence Analyst</span><a href="https://dsci.in" target="_blank" rel="noopener noreferrer">DSCI, Delhi ↗</a><span class="record__note">Zero-day RCE patched across 50,000 devices; five advisories</span></li>
-      <li><time datetime="2022-06">2022-06 → 08</time><span class="record__role">Security Analyst</span><span class="record__org">Security Shark, Delhi</span><span class="record__note">15 assessments and 50+ penetration tests</span></li>
-    </ol>
-
-    <div class="specs">
-      <div class="spec" data-reveal><h3>LLM security</h3><p>prompt injection · jailbreaks · mechanistic interpretability · tokenizer attacks · OWASP LLM top 10</p></div>
-      <div class="spec" data-reveal><h3>Applied AI</h3><p>LangGraph · MCP · A2A · RAG · evals · SFT · RL · VLMs · distillation</p></div>
-      <div class="spec" data-reveal><h3>Infrastructure</h3><p>Python · PyTorch · vLLM · Docker · PostgreSQL · AWS · H200/B300 · air-gapped</p></div>
-      <div class="spec" data-reveal><h3>Security</h3><p>Ghidra · STIX 2.1 · ATT&amp;CK · SIEM/SOAR/UEBA · OSINT</p></div>
-    </div>
-
-    <div class="pairs">
-      <div class="pair" data-reveal>
-        <h3>Education</h3>
-        <p><b>MSc Cyber Security</b>, <a href="https://www.southampton.ac.uk" target="_blank" rel="noopener noreferrer">Southampton ↗</a> — distinction, highest marks in cohort, G-Research prize ↗</p>
-        <p><b>B.Tech CS</b>, Shiv Nadar University — Dean's List</p>
+  <!-- A hand-made visual index gives the interactive 3D work a warmer,
+       more human counterpoint. The 3D stage above remains the primary story. -->
+  <section class="human-interlude" id="illustrations" aria-labelledby="illustrations-title">
+    <div class="human-interlude__head wrap">
+      <div>
+        <p class="human-interlude__eyebrow">Field notes · 2026</p>
+        <h2 id="illustrations-title">The work, in small gestures.</h2>
       </div>
-      <div class="pair" data-reveal>
-        <h3>Awards and speaking</h3>
-        <p><a href="https://www.gresearch.com" target="_blank" rel="noopener noreferrer">G-Research prize ↗</a> · ASME SDC 1st · IAM3D 2nd · Efficycle AIR 7</p>
-        <p><a href="https://www.interpol.int" target="_blank" rel="noopener noreferrer">INTERPOL ↗</a> — 3-day OSINT course: OPSEC, SOCMINT, dark web</p>
-        <p class="note">Before security: director of cinematography for a crew of 16 and an audience of 2,000+.</p>
+      <p class="human-interlude__intro">A visual index of the systems, questions, and people behind the research.</p>
+    </div>
+    <div class="human-gallery wrap" aria-label="Illustrated index of Ashish's work">
+      <a class="human-tile human-tile--landscape human-tile--ink" href="#projects">
+        <img src="assets/img/gallery/security-landscape.webp" width="1536" height="1024" loading="lazy" alt="Abstract illustration of people, flowing data, servers, and a drone moving through a mountain landscape.">
+        <span class="human-tile__caption">A living system · people in the loop</span>
+      </a>
+      <a class="human-tile human-tile--portrait human-tile--ink" href="#projects">
+        <img src="assets/img/gallery/fieldnotes.svg" width="720" height="790" loading="lazy" alt="Hand-drawn field notes showing servers, a drone, a telescope, and people working with AI security systems.">
+        <span class="human-tile__caption">WireOwned · field notes</span>
+      </a>
+      <a class="human-tile human-tile--portrait human-tile--pink" href="#act-drone">
+        <img src="assets/img/w-refusal.webp" width="720" height="405" loading="lazy" alt="Abstract visualization from Ashish's research on language-model refusal.">
+        <span class="human-tile__caption">Layer 23 · looking closer</span>
+      </a>
+      <a class="human-tile human-tile--portrait human-tile--blue" href="#act-vulnsocial">
+        <img src="assets/img/vulnsocial.webp" width="720" height="405" loading="lazy" alt="VulnSocial interface and threat intelligence visualization.">
+        <span class="human-tile__caption">VulnSocial · live signals</span>
+      </a>
+      <a class="human-tile human-tile--landscape human-tile--gold" href="#writing">
+        <img src="assets/img/w-tokenization.webp" width="720" height="405" loading="lazy" alt="Editorial artwork for Ashish's writing on adversarial tokenization.">
+        <span class="human-tile__caption">Writing · make the invisible visible</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       02 · PUBLISHED WRITING & INTERACTIVE ARTIFACTS
+       ==================================================================== -->
+  <section class="section section--tint" id="writing" aria-labelledby="sec-writing-title">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <div>
+          <span class="sec-num">02 · Published Writing</span>
+          <h2 class="sec-title" id="sec-writing-title">Technical Writing &amp; Artifacts</h2>
+        </div>
+        <p class="sec-desc">Published deep dives spanning mechanistic interpretability, threat intelligence graphs, and adversarial LLM tokenization.</p>
+      </header>
+
+      <div class="papers-grid">
+
+        <article class="paper-card" data-reveal>
+          <div>
+            <span class="paper-card__kind">Mechanistic Interpretability · Published</span>
+            <h3 class="paper-card__title">Mechanistic Interpretability of LLM Refusal Behaviour</h3>
+            <p class="paper-card__takeaway">Editing <strong>0.06% of neurons</strong> along Qwen’s Layer 23 refusal direction removes <strong>96% of refusals</strong> with benign answers intact.</p>
+            <div class="paper-card__thumb">
+              <img src="assets/img/w-refusal.webp" width="720" height="405" loading="lazy" decoding="async" alt="Visualization of residual stream refusal direction ablation in Qwen Layer 23.">
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+            <a class="link-arrow" href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">Artifact ↗</a>
+          </div>
+        </article>
+
+        <article class="paper-card" data-reveal>
+          <div>
+            <span class="paper-card__kind">Threat Intelligence · Cited in Global Media</span>
+            <h3 class="paper-card__title">Operation Sindoor Escalation &amp; STIX 2.1 APT Graph</h3>
+            <p class="paper-card__takeaway">Fine-tuned <strong>LLaMA 3.1</strong> converting Telegram, darknet, and X streams into navigable <strong>STIX 2.1</strong> attack graphs at <strong>84% accuracy</strong>.</p>
+            <div class="paper-card__thumb">
+              <img src="assets/img/w-sindoor.webp" width="720" height="405" loading="lazy" decoding="async" alt="Interactive STIX 2.1 threat intelligence graph for Operation Sindoor showing threat actors, malware nodes, and targeted domains.">
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://ashishkhar.github.io/CTI-STIX2.1-OPSIN/" target="_blank" rel="noopener noreferrer">Visualizer ↗</a>
+            <a class="link-arrow" href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Report ↗</a>
+            <a class="link-arrow" href="projects/stix-visualizer.html">Case study →</a>
+          </div>
+        </article>
+
+        <article class="paper-card" data-reveal>
+          <div>
+            <span class="paper-card__kind">LLM Security · Published Essay</span>
+            <h3 class="paper-card__title">Think LLM Tokenization is Benign? Attackers Don’t.</h3>
+            <p class="paper-card__takeaway">How <strong>BPE, WordPiece, and Unicode subword splitting</strong> create adversarial jailbreaks and silent filter bypasses before layer zero.</p>
+            <div class="paper-card__thumb">
+              <img src="assets/img/w-tokenization.webp" width="720" height="405" loading="lazy" decoding="async" alt="Editorial graphic accompanying the essay on adversarial LLM tokenization attacks.">
+            </div>
+          </div>
+
+          <div class="chapter-links">
+            <a class="link-arrow" href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Read on Medium ↗</a>
+            <a class="link-arrow" href="https://medium.com/@kharbandaashish01" target="_blank" rel="noopener noreferrer">All writing ↗</a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
 
-  <section class="block" id="writing" aria-labelledby="h-writing">
-    <header class="block__head">
-      <span class="numeral" aria-hidden="true">03</span>
-      <h2 id="h-writing">Writing</h2>
-      <span class="block__note">Published analysis and manuscripts</span>
-    </header>
-    <div class="writing-grid">
-      <article class="post" data-reveal>
-        <a class="post__media" href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/w-refusal.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
-        </a>
-        <div class="post__body">
-          <time datetime="2026-11">2026-11 · Interpretability</time>
-          <h3><a href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Mechanistic interpretability of LLM refusal behaviour</a></h3>
-          <p>Editing 0.06% of Qwen's neurons removed 96% of refusals on unseen prompts.</p>
-          <p class="links"><a href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Read <span aria-hidden="true">↗</span></a><a href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">Artifact <span aria-hidden="true">↗</span></a></p>
+  <!-- ====================================================================
+       03 · CAREER RECORD (PROGRESSIVE EXPANDABLE TIMELINE), STACK & EDUCATION
+       ==================================================================== -->
+  <section class="section" id="about" aria-labelledby="sec-record-title">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <div>
+          <span class="sec-num">03 · Career Record &amp; Capabilities</span>
+          <h2 class="sec-title" id="sec-record-title">Experience, Teaching &amp; Stack</h2>
         </div>
-      </article>
+        <div class="sec-head__actions">
+          <p class="sec-desc">Scan roles at a glance, or expand any row for full detail.</p>
+          <button class="btn btn--ghost btn--sm" type="button" id="toggle-all-records" aria-pressed="false">Expand all roles +</button>
+        </div>
+      </header>
 
-      <article class="post" data-reveal>
-        <a class="post__media" href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/w-sindoor.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
-        </a>
-        <div class="post__body">
-          <time datetime="2026-05">2026-05 · Threat intelligence</time>
-          <h3><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Operation Sindoor cyber escalation</a></h3>
-          <p>Actor, malware and campaign reconstruction in STIX 2.1; cited in international press.</p>
-          <p class="links"><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Read <span aria-hidden="true">↗</span></a><a href="projects/stix-visualizer.html">Case study</a></p>
-        </div>
-      </article>
+      <div class="record-list" id="record-list">
 
-      <article class="post" data-reveal>
-        <a class="post__media" href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/w-tokenization.webp" width="720" height="405" loading="lazy" decoding="async" alt="">
-        </a>
-        <div class="post__body">
-          <time datetime="2025-11">2025-11 · LLM security</time>
-          <h3><a href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Think LLM tokenisation is benign? Attackers don't.</a></h3>
-          <p>Attack surface introduced by tokenisation, and what it costs to ignore it.</p>
-          <p class="links"><a href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Read <span aria-hidden="true">↗</span></a></p>
+        <!-- NAUSS -->
+        <article class="exp-item record-item" data-reveal>
+          <button class="record-trigger" type="button" data-expand-trigger aria-expanded="false">
+            <div class="record-row__dates">
+              <span>June 2026 to Present</span>
+              <span class="record-row__loc">Saudi Arabia</span>
+            </div>
+            <div>
+              <h3 class="record-row__role">Researcher</h3>
+              <p class="record-row__org">NAUSS · Cyber &amp; Economic Crime Centre</p>
+            </div>
+            <p class="record-row__brief"><strong>INTERPOL OSINT</strong> teaching, <strong>WireOwned</strong> (5.7M reqs, $1M+ saved), <strong>8×H200</strong> drone VLM detection, air-gapped agent builder.</p>
+            <span class="exp-plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-panel">
+            <div class="exp-panel__wrap">
+              <div class="record-panel__inner">
+                <div class="record-panel__meta">
+                  <a class="link-arrow" href="https://nauss.edu.sa/en" target="_blank" rel="noopener noreferrer">nauss.edu.sa ↗</a>
+                </div>
+                <ul class="record-bullets">
+                  <li>Delivered a <strong>3-day OSINT training course to INTERPOL</strong> covering OPSEC, reverse image search, SOCMINT, and dark-web investigation.</li>
+                  <li>Built <strong>WireOwned</strong> (8-protocol LLM honeypot, first to serve SMB &amp; RDP): <strong>5.7M attacker requests</strong> (96.3% non-LLM), 1,200+ malware samples (20% unseen by VT/OTX/Resecurity), early RondoDox &amp; toll-fraud warnings 2 weeks pre-reporting, $300k → $5k ($1M+ saved).</li>
+                  <li>Deployed zero-hand-label CCTV/drone weapon detection (VLM auto-labeling on air-gapped <strong>8×H200</strong> servers distilling into a <strong>60 FPS</strong> hourly-refreshed detector) and evaluated frontier VLMs on paired drone RGB/IR footage (up to 397B params).</li>
+                  <li>Shipped an <strong>air-gapped no-code agent builder</strong> (LangGraph, RAG, LLM-wiki memory, cron) for business and training departments.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- EY -->
+        <article class="exp-item record-item" data-reveal>
+          <button class="record-trigger" type="button" data-expand-trigger aria-expanded="false">
+            <div class="record-row__dates">
+              <span>Feb 2026 to June 2026</span>
+              <span class="record-row__loc">Noida, India</span>
+            </div>
+            <div>
+              <h3 class="record-row__role">Senior Consultant (AI Security)</h3>
+              <p class="record-row__org">EY · Cybersecurity AI R&amp;D CoE</p>
+            </div>
+            <p class="record-row__brief">Built Agentic SOC agents, trained <strong>3B/7B/20B</strong> models on <strong>A100/B300</strong>, 40k CoT dataset at <strong>200 EPS</strong>.</p>
+            <span class="exp-plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-panel">
+            <div class="exp-panel__wrap">
+              <div class="record-panel__inner">
+                <div class="record-panel__meta">
+                  <a class="link-arrow" href="https://www.ey.com/en_gl" target="_blank" rel="noopener noreferrer">ey.com ↗</a>
+                </div>
+                <ul class="record-bullets">
+                  <li>Built an Agentic SOC for autonomous detection, triage, and response across SIEM/SOAR/UEBA with deterministic validation harnesses blocking hallucinated actions.</li>
+                  <li>Trained domain-specific security models (<strong>3B, 7B, 20B</strong>) with a custom tokenizer, SFT, and RL alignment on <strong>A100/B300</strong> GPUs.</li>
+                  <li>Converted analyst SOPs into a <strong>40k-sample chain-of-thought dataset</strong> training 5 security agents running root-cause analysis at <strong>200 critical events/sec</strong> over episodic, procedural, semantic, and temporal graph memory.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CISAI -->
+        <article class="exp-item record-item" data-reveal>
+          <button class="record-trigger" type="button" data-expand-trigger aria-expanded="false">
+            <div class="record-row__dates">
+              <span>Jan 2025 to Feb 2026</span>
+              <span class="record-row__loc">Delhi, India</span>
+            </div>
+            <div>
+              <h3 class="record-row__role">Cyber Security Researcher</h3>
+              <p class="record-row__org">Centre for Internet Studies &amp; AI (CISAI)</p>
+            </div>
+            <p class="record-row__brief"><strong>MCP/A2A</strong> multi-agent SOC (-60% triage, -35% FP), <strong>7-30d</strong> pre-KEV CVE forecasting, Semantic Nmap (<strong>+61%</strong> services).</p>
+            <span class="exp-plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-panel">
+            <div class="exp-panel__wrap">
+              <div class="record-panel__inner">
+                <div class="record-panel__meta">
+                  <a class="link-arrow" href="https://github.com/ashishkhar/reasoning-agents-framework" target="_blank" rel="noopener noreferrer">reasoning-agents ↗</a>
+                </div>
+                <ul class="record-bullets">
+                  <li>Built a multi-agent SOC framework (<strong>MCP, A2A, LangChain</strong>) where AI correlates/enriches logs and analysts verify: <strong>30% fewer analysts</strong> needed, triage time down 60%, false positives down 35%.</li>
+                  <li>Flagged mass-exploited CVEs <strong>7-30 days before CISA KEV</strong> from social trend signals alone (~70% accuracy, 1/10th the data of commercial feeds).</li>
+                  <li>Solved Nmap’s 28% unmatched banner gap via an open-weight semantic clustering model, TF-IDF + DBSCAN vendor matching, and LLM-generated PCRE/CPE parsers: <strong>61% more services identified</strong>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DSCI -->
+        <article class="exp-item record-item" data-reveal>
+          <button class="record-trigger" type="button" data-expand-trigger aria-expanded="false">
+            <div class="record-row__dates">
+              <span>Jan 2023 to July 2023</span>
+              <span class="record-row__loc">Delhi, India</span>
+            </div>
+            <div>
+              <h3 class="record-row__role">Threat Intelligence &amp; Research</h3>
+              <p class="record-row__org">DSCI (NASSCOM)</p>
+            </div>
+            <p class="record-row__brief"><strong>Zero-day IoT RCE</strong> patched across <strong>50,000+ units</strong>, <strong>10+ malware binaries</strong> reversed in Ghidra, 5 national advisories.</p>
+            <span class="exp-plus" aria-hidden="true"></span>
+          </button>
+          <div class="exp-panel">
+            <div class="exp-panel__wrap">
+              <div class="record-panel__inner">
+                <div class="record-panel__meta">
+                  <a class="link-arrow" href="https://dsci.in/advisory/threat-intel" target="_blank" rel="noopener noreferrer">Advisories ↗</a>
+                </div>
+                <ul class="record-bullets">
+                  <li>Found a <strong>zero-day RCE</strong> in a widely deployed IoT device (CWE-306, CWE-639, CWE-862), patched across <strong>50,000+ units</strong>.</li>
+                  <li>Published 5 threat advisories and reverse-engineered 10+ malware samples (Ghidra) for national threat-intelligence exchanges.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- 4-COLUMN TECHNICAL SPECIFICATION MATRIX -->
+      <div class="specs-grid" aria-label="Technical skills matrix">
+        <div class="spec-card" data-reveal>
+          <h3 class="spec-card__head">LLM Security</h3>
+          <p class="spec-card__body">Prompt injection, jailbreaks, mechanistic interpretability, adversarial tokenizer attacks, OWASP LLM &amp; Agentic Top 10.</p>
         </div>
-      </article>
+        <div class="spec-card" data-reveal>
+          <h3 class="spec-card__head">Applied AI</h3>
+          <p class="spec-card__body">Agents (LangGraph, MCP, A2A), RAG, evals, prompt engineering, SFT, RL alignment, LoRA, custom tokenizers, VLMs, model distillation.</p>
+        </div>
+        <div class="spec-card" data-reveal>
+          <h3 class="spec-card__head">Infrastructure</h3>
+          <p class="spec-card__body">Python, PyTorch, Hugging Face, vLLM, Docker, PostgreSQL, AWS, GCP, NVIDIA H200 / B300 / A100 clusters, air-gapped on-prem systems.</p>
+        </div>
+        <div class="spec-card" data-reveal>
+          <h3 class="spec-card__head">Security Engineering</h3>
+          <p class="spec-card__body">Malware reverse engineering (Ghidra), threat intelligence (STIX 2.1, MITRE ATT&amp;CK), SIEM / SOAR / UEBA, pentesting, OSINT.</p>
+        </div>
+      </div>
+
+      <!-- EDUCATION, HONOURS & CRAFT -->
+      <div class="edu-grid">
+        <div class="edu-card" data-reveal>
+          <div class="edu-card__tag">2023 to 2024 · Postgraduate</div>
+          <h3><a href="https://www.southampton.ac.uk" target="_blank" rel="noopener noreferrer">University of Southampton ↗</a></h3>
+          <p><strong>MSc Cyber Security</strong>: Distinction, <strong>highest marks in cohort</strong>, ECS Research Prize (<a href="https://www.gresearch.com" target="_blank" rel="noopener noreferrer">G-Research Prize ↗</a>).</p>
+          <p>Thesis: fine-tuned LLaMA 3.1 converting Telegram, darknet, and X feeds into STIX 2.1 intel and an APT graph (84% accuracy).</p>
+        </div>
+
+        <div class="edu-card" data-reveal>
+          <div class="edu-card__tag">2019 to 2023 · Undergraduate</div>
+          <h3>Shiv Nadar University</h3>
+          <p><strong>B.Tech Computer Science</strong>, minor in Cyber Security (<strong>Dean’s List</strong>).</p>
+          <p>Engineering honours: ASME SDC <strong>World Rank 1</strong> · ASME IAM3D <strong>World Rank 2</strong> · Efficycle <strong>AIR 7</strong>.</p>
+        </div>
+
+        <div class="edu-card" data-reveal>
+          <div class="edu-card__tag">Instruction &amp; Visual Craft</div>
+          <h3>INTERPOL &amp; Cinematography</h3>
+          <p><strong>INTERPOL Instructor (2026)</strong>: designed and taught a 3-day hands-on OSINT course covering OPSEC, SOCMINT, and dark-web investigation.</p>
+          <p>Before security: <strong>Director of Cinematography</strong> leading a crew of 16 across production and post-production for an audience of 2,000+.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="block contact" id="contact" aria-labelledby="h-contact">
-    <header class="block__head">
-      <span class="numeral" aria-hidden="true">04</span>
-      <h2 id="h-contact">Contact</h2>
-      <span class="block__note">Direct enquiries only</span>
-    </header>
-    <p class="contact__lede">Open to research roles, forward-deployed engineering and speaking engagements. <a href="mailto:kharbandaashish01@gmail.com">kharbandaashish01@gmail.com ↗</a></p>
-    <ul class="actions">
-      <li><a class="btn btn--primary" href="mailto:kharbandaashish01@gmail.com">email <span aria-hidden="true">↗</span></a></li>
-      <li><a class="btn" href="https://www.linkedin.com/in/ashishkhar/" target="_blank" rel="noopener noreferrer">linkedin <span aria-hidden="true">↗</span></a></li>
-      <li><a class="btn" href="https://github.com/ashishkhar" target="_blank" rel="noopener noreferrer">github <span aria-hidden="true">↗</span></a></li>
-      <li><a class="btn" href="https://medium.com/@kharbandaashish01" target="_blank" rel="noopener noreferrer">medium <span aria-hidden="true">↗</span></a></li>
-    </ul>
-    <p class="note">Riyadh / Delhi · GMT+3 · replies within one working day</p>
-  </section>
+  <!-- ====================================================================
+       04 · EDITORIAL PORTRAIT & DIRECT CONTACT
+       ==================================================================== -->
+  <section class="section section--tint" id="contact" aria-labelledby="sec-contact-title">
+    <div class="wrap">
+      <div class="contact-spread" data-reveal>
+        <figure class="portrait-card">
+          <img src="assets/img/editorial-portrait.webp" width="800" height="800" loading="lazy" decoding="async" alt="Portrait of Ashish Kharbanda, AI security researcher and applied AI engineer.">
+          <figcaption>
+            <span>ASHISH KHARBANDA</span>
+          </figcaption>
+        </figure>
 
-  <section class="block index" id="index" aria-labelledby="h-index">
-    <header class="block__head">
-      <span class="numeral" aria-hidden="true">05</span>
-      <h2 id="h-index">Index</h2>
-      <span class="block__note">Every URL on this page, with status · dead links retained and labelled</span>
-    </header>
+        <div>
+          <span class="sec-num">04 · Contact</span>
+          <h2 class="contact-panel__title" id="sec-contact-title">If things align, let’s talk.</h2>
+          <p class="contact-panel__copy">
+            If you think our work aligns, contact me over email.
+          </p>
 
-    <div class="index__cols">
-      <div class="index__group">
-        <h3>Live</h3>
-        <ul>
-          <li><a href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">VulnSocial</a><span>vulnsocial.com</span><em>live</em></li>
-          <li><a href="https://ashishkhar.github.io/CTI-STIX2.1-OPSIN/" target="_blank" rel="noopener noreferrer">Sindoor visualizer</a><span>ashishkhar.github.io/CTI-STIX2.1-OPSIN</span><em>live</em></li>
-          <li><a href="http://69.62.84.5:3000/login" target="_blank" rel="noopener noreferrer">QR demo</a><span>69.62.84.5:3000</span><em>down</em></li>
-          <li><a href="http://69.62.84.5:8002/" target="_blank" rel="noopener noreferrer">Voice assistant demo</a><span>69.62.84.5:8002</span><em>down</em></li>
-          <li><a href="https://ashishkhar-cve-analysis-dashboard-cve-details-jrsajx.streamlit.app" target="_blank" rel="noopener noreferrer">CVE dashboard</a><span>streamlit.app</span><em>sleeps</em></li>
-        </ul>
-      </div>
-      <div class="index__group">
-        <h3>Source and case studies</h3>
-        <ul>
-          <li><a href="https://github.com/ashishkhar/InsightDocs" target="_blank" rel="noopener noreferrer">InsightDocs repo</a><span>github.com/ashishkhar/InsightDocs</span><em>code</em></li>
-          <li><a href="https://github.com/ashishkhar/CTI-STIX2.1-OPSIN" target="_blank" rel="noopener noreferrer">STIX pipeline repo</a><span>github.com/ashishkhar/CTI-STIX2.1-OPSIN</span><em>code</em></li>
-          <li><a href="https://github.com/ashishkhar/ai-soc-0.1" target="_blank" rel="noopener noreferrer">ai-soc-0.1</a><span>github.com/ashishkhar/ai-soc-0.1</span><em>code</em></li>
-          <li><a href="https://github.com/ashishkhar/reasoning-agents-framework" target="_blank" rel="noopener noreferrer">reasoning-agents</a><span>github.com/ashishkhar/reasoning-agents-framework</span><em>code</em></li>
-          <li><a href="projects/stix-visualizer.html">STIX detail</a><span>projects/stix-visualizer.html</span><em>page</em></li>
-          <li><a href="projects/insightdocs.html">InsightDocs detail</a><span>projects/insightdocs.html</span><em>page</em></li>
-          <li><a href="projects/vulnsocial.html">VulnSocial case study</a><span>projects/vulnsocial.html</span><em>page</em></li>
-          <li><a href="projects/cve-dashboard.html">CVE detail</a><span>projects/cve-dashboard.html</span><em>page</em></li>
-        </ul>
-      </div>
-      <div class="index__group">
-        <h3>Writing</h3>
-        <ul>
-          <li><a href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">Refusal interpretability</a><span>artifact</span><em>live</em></li>
-          <li><a href="https://medium.com/@kharbandaashish01/mechanistic-interpretability-of-llm-refusal-behaviour-0f270100ad11" target="_blank" rel="noopener noreferrer">Refusal post</a><span>medium.com/@kharbandaashish01</span><em>post</em></li>
-          <li><a href="https://medium.com/@kharbandaashish01/think-llm-tokenization-is-benign-attackers-dont-1129304e916e" target="_blank" rel="noopener noreferrer">Tokenization post</a><span>medium.com/@kharbandaashish01</span><em>post</em></li>
-          <li><a href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Sindoor report</a><span>medium.com/@kharbandaashish01</span><em>post</em></li>
-          <li><a href="https://medium.com/@kharbandaashish01" target="_blank" rel="noopener noreferrer">Blog</a><span>medium.com/@kharbandaashish01</span><em>profile</em></li>
-          <li><a href="https://dsci.in/advisory/threat-intel" target="_blank" rel="noopener noreferrer">DSCI advisories</a><span>dsci.in/advisory/threat-intel</span><em>hub</em></li>
-        </ul>
-      </div>
-      <div class="index__group">
-        <h3>Profiles and files</h3>
-        <ul>
-          <li><a href="mailto:kharbandaashish01@gmail.com">email</a><span>kharbandaashish01@gmail.com</span><em>mail</em></li>
-          <li><a href="resume.pdf" download>cv.pdf</a><span>resume.pdf</span><em>pdf</em></li>
-          <li><a href="https://www.linkedin.com/in/ashishkhar/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span>linkedin.com/in/ashishkhar</span><em>profile</em></li>
-          <li><a href="https://github.com/ashishkhar" target="_blank" rel="noopener noreferrer">GitHub</a><span>github.com/ashishkhar</span><em>profile</em></li>
-          <li><a href="https://nauss.edu.sa/en" target="_blank" rel="noopener noreferrer">NAUSS</a><span>nauss.edu.sa/en</span><em>org</em></li>
-          <li><a href="https://www.ey.com/en_gl" target="_blank" rel="noopener noreferrer">EY</a><span>ey.com</span><em>org</em></li>
-          <li><a href="https://dsci.in" target="_blank" rel="noopener noreferrer">DSCI</a><span>dsci.in</span><em>org</em></li>
-          <li><a href="https://www.southampton.ac.uk" target="_blank" rel="noopener noreferrer">Southampton</a><span>southampton.ac.uk</span><em>org</em></li>
-        </ul>
+          <div class="contact-panel__actions">
+            <a class="btn btn--primary" href="mailto:ashish.kharbanda.csj@gmail.com">ashish.kharbanda.csj@gmail.com ↗</a>
+            <a class="btn" href="https://www.linkedin.com/in/ashishkhar/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="btn" href="https://vulnsocial.com" target="_blank" rel="noopener noreferrer">VulnSocial.com ↗</a>
+          </div>
+
+          <div class="contact-panel__channels">
+            <a href="https://medium.com/@kharbandaashish01" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+            <a href="https://ashishkhar.github.io/Mechanistic-Interpretability-of-LLM-Refusal-Behaviour/" target="_blank" rel="noopener noreferrer">Refusal Artifact ↗</a>
+            <a href="https://ashishkhar.github.io/CTI-STIX2.1-OPSIN/" target="_blank" rel="noopener noreferrer">STIX 2.1 Visualizer ↗</a>
+            <a href="https://dsci.in/advisory/threat-intel" target="_blank" rel="noopener noreferrer">DSCI Advisories ↗</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="foot">
-  <p><span class="foot__mark">AK</span> © 2026 Ashish Kharbanda · set in Bodoni Moda, EB Garamond, IBM Plex Mono · built by hand, no framework</p>
-  <p><a href="#top">↑ top</a></p>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span>© 2026 Ashish Kharbanda</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
 </footer>
 
-<script src="assets/js/boot.js" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script type="module" src="assets/js/world-stage.js?v=26"></script>
 </body>
 </html>

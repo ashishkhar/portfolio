@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ashishkhar.github.io/portfolio/</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://ashishkhar.github.io/portfolio/projects/vulnsocial.html</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://ashishkhar.github.io/portfolio/projects/stix-visualizer.html</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://ashishkhar.github.io/portfolio/projects/insightdocs.html</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://ashishkhar.github.io/portfolio/projects/cve-dashboard.html</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://ashishkhar.github.io/portfolio/projects/simon-game.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url>
+    <loc>https://ashish.vulnsocial.com/</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ashish.vulnsocial.com/projects/vulnsocial.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://ashish.vulnsocial.com/projects/stix-visualizer.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
 </urlset>

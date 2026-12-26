@@ -1,522 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A pipeline that converts unstructured threat reporting into STIX 2.1 objects and a navigable attack graph, with a written case study.">
-    <title>STIX2.1 Visualizer | Ashish Kharbanda</title>
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/project-detail.css?v=2">
-    <link rel="stylesheet" href="../css/vectors.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
-    <style>
-        /* Apple-specific styles */
-        .apple-hero {
-            min-height: 80vh;
-            padding: 180px 0 100px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .apple-hero h1 {
-            font-size: 64px;
-            font-weight: 700;
-            margin: 0 0 24px;
-            letter-spacing: -1px;
-            color: #1a1a1a;
-        }
-        
-        .apple-tagline {
-            font-size: 32px;
-            font-weight: 600;
-            color: #1a1a1a;
-            margin: 0 0 24px;
-            max-width: 700px;
-        }
-        
-        .apple-description {
-            font-size: 20px;
-            font-weight: 400;
-            line-height: 1.5;
-            color: #555;
-            margin: 0 0 48px;
-            max-width: 650px;
-        }
-        
-        .apple-hero-image {
-            position: absolute;
-            top: 10%;
-            right: -10%;
-            width: 70%;
-            height: 90%;
-            transform: rotate(-15deg);
-            z-index: -1;
-        }
-        
-        .apple-links {
-            display: flex;
-            gap: 24px;
-            margin-top: 32px;
-        }
-        
-        .apple-link {
-            font-size: 18px;
-            font-weight: 500;
-            color: #0066CC;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            transition: all 0.3s ease;
-        }
-        
-        .apple-link i {
-            margin-left: 6px;
-            transition: transform 0.3s ease;
-        }
-        
-        .apple-link:hover {
-            color: #004499;
-        }
-        
-        .apple-link:hover i {
-            transform: translateX(4px);
-        }
-        
-        .apple-features {
-            padding: 120px 0;
-            background-color: #f5f5f7;
-        }
-        
-        .feature-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 96px;
-            margin-top: 64px;
-        }
-        
-        .feature-block {
-            padding: 32px 0;
-        }
-        
-        .feature-block h3 {
-            font-size: 28px;
-            font-weight: 600;
-            margin: 0 0 16px;
-            color: #1a1a1a;
-        }
-        
-        .feature-block p {
-            font-size: 18px;
-            line-height: 1.6;
-            color: #555;
-            margin: 0;
-        }
-        
-        .section-headline {
-            font-size: 48px;
-            font-weight: 700;
-            color: #1a1a1a;
-            text-align: center;
-            margin-bottom: 32px;
-        }
-        
-        .section-subheadline {
-            font-size: 20px;
-            font-weight: 400;
-            color: #555;
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 64px;
-            line-height: 1.5;
-        }
-        
-        .tech-column {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-        
-        .tech-column h3 {
-            font-size: 24px;
-            font-weight: 600;
-            margin: 0 0 24px;
-            color: #1a1a1a;
-        }
-        
-        .tech-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        
-        .tech-item {
-            background-color: #fff;
-            border-radius: 20px;
-            padding: 12px 24px;
-            color: #1a1a1a;
-            font-weight: 500;
-            font-size: 16px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-        }
-        
-        .challenge-block {
-            background-color: #fff;
-            border-radius: 20px;
-            padding: 32px;
-            margin-bottom: 32px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        
-        .challenge-block:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-        }
-        
-        .challenge-block h3 {
-            font-size: 24px;
-            font-weight: 600;
-            margin: 0 0 16px;
-            color: #1a1a1a;
-        }
-        
-        .challenge-block p {
-            font-size: 16px;
-            line-height: 1.6;
-            color: #555;
-            margin: 0 0 16px;
-        }
-        
-        .challenge-block p:last-child {
-            margin-bottom: 0;
-        }
-        
-        @media (max-width: 992px) {
-            .apple-hero h1 {
-                font-size: 48px;
-            }
-            
-            .apple-tagline {
-                font-size: 24px;
-            }
-            
-            .apple-description {
-                font-size: 18px;
-            }
-            
-            .feature-grid {
-                grid-template-columns: 1fr;
-                gap: 48px;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            .apple-hero {
-                padding: 120px 0 80px;
-            }
-            
-            .apple-hero h1 {
-                font-size: 36px;
-            }
-            
-            .apple-tagline {
-                font-size: 20px;
-            }
-            
-            .apple-links {
-                flex-direction: column;
-                gap: 16px;
-            }
-            
-            .section-headline {
-                font-size: 36px;
-            }
-        }
-    </style>
-    <link rel="preload" href="../assets/fonts/grenze700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../assets/css/detail.css?v=2">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Operation Sindoor &amp; STIX 2.1 APT Graph | Ashish Kharbanda</title>
+<meta name="description" content="MSc Cyber Security thesis foundation and Operation Sindoor threat intelligence report: fine-tuned LLaMA 3.1 converting Telegram, darknet, and X feeds into STIX 2.1 objects and navigable APT graphs (84% accuracy).">
+<link rel="canonical" href="https://ashish.vulnsocial.com/projects/stix-visualizer.html">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/css/portfolio.css?v=13">
+<style>
+  .case-hero { padding: clamp(32px, 6.5vh, 80px) 0 38px; border-bottom: 1px solid var(--line); }
+  .case-hero__sub { margin: 16px 0 0; max-width: 62ch; font-size: clamp(0.96rem, 2.2vw, 1.08rem); color: var(--ink-2); line-height: 1.62; }
+  .case-shot { margin: 30px 0 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); background: var(--bg-soft); }
+  .case-shot figcaption { padding: 12px 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-family: var(--f-mono); font-size: 0.7rem; color: var(--ink-3); background: #ffffff; overflow-wrap: anywhere; }
+  .case-body { padding: clamp(36px, 6vh, 54px) 0; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 40px; align-items: start; }
+  .case-body > * { min-width: 0; }
+  .case-prose h2 { margin: 0 0 14px; font-family: var(--f-display); font-size: clamp(1.5rem, 4.8vw, 1.9rem); font-weight: 700; letter-spacing: -0.03em; color: var(--ink); }
+  .case-prose p { margin: 0 0 16px; color: var(--ink-2); line-height: 1.66; }
+  .case-prose strong { color: var(--ink); font-weight: 600; }
+  @media (max-width: 920px) { .case-body { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+  @media (max-width: 560px) {
+    .site-nav .btn--sm { padding: 6px 11px; font-size: 0.74rem; white-space: nowrap; }
+    .case-shot figcaption { padding: 10px 12px; font-size: 0.66rem; }
+  }
+</style>
 </head>
-<body class="detail">
-    <header class="glass-nav">
-        <div class="container">
-            <nav class="navbar">
-                <div class="logo">
-                    <a href="../index.html">AK</a>
-                </div>
-                <ul class="nav-links">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../index.html#projects">Projects</a></li>
-                    <li><a href="../index.html#about">About</a></li>
-                    <li><a href="../index.html#contact">Contact</a></li>
-                </ul>
-                <div class="nav-actions">
-                    <button id="theme-toggle" aria-label="Toggle theme">
-                        <i class="fas fa-moon"></i>
-                        <i class="fas fa-sun"></i>
-                    </button>
-                    <div class="hamburger">
-                        <span class="bar"></span>
-                        <span class="bar"></span>
-                        <span class="bar"></span>
-                    </div>
-                </div>
-            </nav>
-        </div>
-    </header>
+<body>
+<header class="site-header">
+  <nav class="wrap site-nav" aria-label="Primary">
+    <a class="btn btn--ghost btn--sm" href="../index.html#writing">← Back to Portfolio</a>
+    <div class="site-nav__right">
+      <a class="btn btn--primary btn--sm" href="https://ashishkhar.github.io/CTI-STIX2.1-OPSIN/" target="_blank" rel="noopener noreferrer">Open Live Visualizer ↗</a>
+    </div>
+  </nav>
+</header>
 
-    <main>
-        <!-- Apple-style Hero Section -->
-        <section class="apple-hero">
-            <div class="container">
-                <div data-aos="fade-up" data-aos-duration="1000">
-                    <h1>STIX2.1 Visualizer</h1>
-                    <h2 class="apple-tagline">Threat intelligence from plain text.</h2>
-                    <p class="apple-description">An advanced tool that transforms complex STIX data into intuitive, interactive graph visualizations for enhanced threat intelligence analysis.</p>
-                    
-                    <div class="apple-links">
-                        <a href="https://6mzene6ct2nvevulxrb4fg.streamlit.app" class="apple-link" target="_blank">
-                            Try the demo <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="https://github.com/ashishkhar/CTI-STIX2.1-OPSIN" class="apple-link" target="_blank">
-                            View on GitHub <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="apple-hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
-                    <div class="stix-vector interactive-vector" style="height: 500px; transform: scale(1.5);">
-                        <div class="graph-visualization">
-                            <div class="node-container">
-                                <div class="node node-threat-actor"></div>
-                                <div class="node node-malware"></div>
-                                <div class="node node-indicator"></div>
-                                <div class="node node-tool"></div>
-                                <div class="node node-campaign"></div>
-                                <div class="edge edge-uses"></div>
-                                <div class="edge edge-targets"></div>
-                                <div class="edge edge-indicates"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<main class="wrap">
+  <section class="case-hero">
+    <span class="sec-num">MSc Thesis (Southampton · ECS Research Prize) · Cited in Global Media</span>
+    <h1 class="hero__title" style="margin-top:8px;">Operation Sindoor &amp; STIX 2.1 Graph</h1>
+    <p class="case-hero__sub">
+      Converting unstructured Telegram, darknet, and X threat reporting into standardized STIX 2.1 intelligence objects and interactive APT relationship graphs, powered by a custom fine-tuned LLaMA 3.1 extraction pipeline (84% CTI accuracy).
+    </p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="https://ashishkhar.github.io/CTI-STIX2.1-OPSIN/" target="_blank" rel="noopener noreferrer">Open Live Visualizer ↗</a>
+      <a class="btn btn--ghost" href="https://medium.com/@kharbandaashish01/cyber-escalation-between-india-and-pakistan-following-operation-sindoor-a-threat-intelligence-d8f59ae68b76" target="_blank" rel="noopener noreferrer">Read Full Report ↗</a>
+      <a class="btn btn--ghost" href="https://github.com/ashishkhar/CTI-STIX2.1-OPSIN" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
+    </div>
 
-        <!-- Key Features Section -->
-        <section class="apple-features">
-            <div class="container">
-                <h2 class="section-headline" data-aos="fade-up">Capabilities</h2>
-                <p class="section-subheadline" data-aos="fade-up" data-aos-delay="100">Transform complex threat data into actionable intelligence with advanced visualization and analytics.</p>
-                
-                <div class="feature-grid">
-                    <div class="feature-block" data-aos="fade-up" data-aos-delay="200">
-                        <h3>NLP-Powered Extraction</h3>
-                        <p>Extract STIX entities and relationships from unstructured threat reports using advanced natural language processing techniques with domain-specific entity recognition.</p>
-                    </div>
-                    
-                    <div class="feature-block" data-aos="fade-up" data-aos-delay="300">
-                        <h3>Interactive Graph Visualization</h3>
-                        <p>Experience dynamic, force-directed graph rendering with contextual node styling and relationship highlighting for intuitive exploration of complex threat landscapes.</p>
-                    </div>
-                    
-                    <div class="feature-block" data-aos="fade-up" data-aos-delay="400">
-                        <h3>Pattern Detection</h3>
-                        <p>Automatically identify common attack patterns and techniques across different threat reports using advanced graph algorithms and similarity detection.</p>
-                    </div>
-                    
-                    <div class="feature-block" data-aos="fade-up" data-aos-delay="500">
-                        <h3>Multi-Format Support</h3>
-                        <p>Import and export capabilities for STIX 2.1 JSON, CSV, and clean integration with TAXII servers to connect with the broader threat intelligence ecosystem.</p>
-                    </div>
-                    
-                    <div class="feature-block" data-aos="fade-up" data-aos-delay="600">
-                        <h3>Analytical Toolset</h3>
-                        <p>Leverage graph metrics, centrality analysis, and community detection algorithms for deeper threat investigation and identification of crucial nodes in attack patterns.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Technology Section -->
-        <section class="container" style="padding: 120px 0;">
-            <h2 class="section-headline" data-aos="fade-up">Technology Stack</h2>
-            <p class="section-subheadline" data-aos="fade-up" data-aos-delay="100">Built with current technologies for optimal performance, scalability, and visualization capabilities.</p>
-            
-            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 48px; margin-top: 64px;">
-                <div class="tech-column" data-aos="fade-up" data-aos-delay="200">
-                    <h3>Frontend</h3>
-                    <div class="tech-list">
-                        <span class="tech-item">Streamlit</span>
-                        <span class="tech-item">D3.js</span>
-                        <span class="tech-item">Cytoscape.js</span>
-                    </div>
-                </div>
-                
-                <div class="tech-column" data-aos="fade-up" data-aos-delay="300">
-                    <h3>Backend</h3>
-                    <div class="tech-list">
-                        <span class="tech-item">Python</span>
-                        <span class="tech-item">Flask API</span>
-                        <span class="tech-item">NetworkX</span>
-                    </div>
-                </div>
-                
-                <div class="tech-column" data-aos="fade-up" data-aos-delay="400">
-                    <h3>NLP & ML</h3>
-                    <div class="tech-list">
-                        <span class="tech-item">SpaCy</span>
-                        <span class="tech-item">HuggingFace</span>
-                        <span class="tech-item">BERT</span>
-                    </div>
-                </div>
-                
-                <div class="tech-column" data-aos="fade-up" data-aos-delay="500">
-                    <h3>Data Processing</h3>
-                    <div class="tech-list">
-                        <span class="tech-item">STIX2 Library</span>
-                        <span class="tech-item">Pandas</span>
-                        <span class="tech-item">NumPy</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <figure class="case-shot">
+      <img src="../assets/img/w-sindoor.webp" width="720" height="405" style="width:100%;" alt="Interactive Operation Sindoor STIX 2.1 threat graph displaying threat actors, malware families, indicators, and target relationships.">
+      <figcaption><span>Interactive STIX 2.1 timeline &amp; relationship graph</span><span>ashishkhar.github.io/CTI-STIX2.1-OPSIN</span></figcaption>
+    </figure>
+  </section>
 
-        <!-- Challenges Section -->
-        <section style="background-color: #f5f5f7; padding: 120px 0;">
-            <div class="container">
-                <h2 class="section-headline" data-aos="fade-up">Challenges & Solutions</h2>
-                <p class="section-subheadline" data-aos="fade-up" data-aos-delay="100">Engineering innovations that overcame complex technical hurdles in threat intelligence visualization.</p>
-                
-                <div style="max-width: 800px; margin: 0 auto;">
-                    <div class="challenge-block" data-aos="fade-up" data-aos-delay="200">
-                        <h3>Entity Extraction Accuracy</h3>
-                        <p><strong>Challenge:</strong> Accurately identifying cybersecurity entities from unstructured text with domain-specific terminology</p>
-                        <p><strong>Solution:</strong> Fine-tuned BERT-based models on cybersecurity corpora with custom entity types and context-aware classification</p>
-                    </div>
-                    
-                    <div class="challenge-block" data-aos="fade-up" data-aos-delay="300">
-                        <h3>Graph Scalability</h3>
-                        <p><strong>Challenge:</strong> Maintaining interactive performance with large threat intelligence graphs containing thousands of nodes</p>
-                        <p><strong>Solution:</strong> Implemented graph partitioning, level-of-detail rendering, and WebGL-based visualization to handle complex graphs</p>
-                    </div>
-                    
-                    <div class="challenge-block" data-aos="fade-up" data-aos-delay="400">
-                        <h3>STIX Complexity</h3>
-                        <p><strong>Challenge:</strong> Managing the complexity of STIX 2.1 data model with numerous object types and relationship semantics</p>
-                        <p><strong>Solution:</strong> Developed a simplified abstraction layer with intelligent defaults while preserving full STIX 2.1 compliance</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Results Section -->
-        <section class="container" style="padding: 120px 0;">
-            <h2 class="section-headline" data-aos="fade-up">Results & Impact</h2>
-            <p class="section-subheadline" data-aos="fade-up" data-aos-delay="100">Measurable improvements in threat intelligence analysis and visualization.</p>
-            
-            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px; margin-top: 64px;">
-                <div style="background-color: #f5f5f7; border-radius: 20px; padding: 40px; text-align: center;" data-aos="fade-up" data-aos-delay="200">
-                    <div style="font-size: 64px; font-weight: 700; color: #0066CC; margin-bottom: 16px;">60%</div>
-                    <p style="font-size: 20px; color: #1a1a1a; margin: 0;">Faster threat analysis time</p>
-                </div>
-                
-                <div style="background-color: #f5f5f7; border-radius: 20px; padding: 40px; text-align: center;" data-aos="fade-up" data-aos-delay="300">
-                    <div style="font-size: 64px; font-weight: 700; color: #0066CC; margin-bottom: 16px;">45%</div>
-                    <p style="font-size: 20px; color: #1a1a1a; margin: 0;">Improved pattern detection</p>
-                </div>
-                
-                <div style="background-color: #f5f5f7; border-radius: 20px; padding: 40px; text-align: center;" data-aos="fade-up" data-aos-delay="400">
-                    <div style="font-size: 64px; font-weight: 700; color: #0066CC; margin-bottom: 16px;">10k+</div>
-                    <p style="font-size: 20px; color: #1a1a1a; margin: 0;">Threat reports processed</p>
-                </div>
-                
-                <div style="background-color: #f5f5f7; border-radius: 20px; padding: 40px; text-align: center;" data-aos="fade-up" data-aos-delay="500">
-                    <div style="font-size: 64px; font-weight: 700; color: #0066CC; margin-bottom: 16px;">80%</div>
-                    <p style="font-size: 20px; color: #1a1a1a; margin: 0;">Entity extraction accuracy</p>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Call to action -->
-        <section style="background-color: #f5f5f7; padding: 120px 0; text-align: center;">
-            <div class="container">
-                <h2 class="section-headline" data-aos="fade-up" style="margin-bottom: 24px;">Ready to transform your threat intelligence?</h2>
-                <div data-aos="fade-up" data-aos-delay="100">
-                    <a href="https://6mzene6ct2nvevulxrb4fg.streamlit.app" class="btn primary" style="font-size: 18px; padding: 16px 32px; border-radius: 30px;" target="_blank">
-                        Try the demo
-                    </a>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Project Navigation -->
-        <div class="project-navigation" style="padding: 80px 0; background-color: #fff;">
-            <div class="container">
-                <a href="cve-dashboard.html" class="prev-project">
-                    <i class="fas fa-arrow-left"></i>
-                    <span>CVE Analysis Dashboard</span>
-                </a>
-                <a href="../index.html#projects" class="all-projects" aria-label="All projects">
-                    <i class="fas fa-th"></i>
-                </a>
-                <a href="simon-game.html" class="next-project">
-                    <span>Simon Game</span>
-                    <i class="fas fa-arrow-right"></i>
-                </a>
-            </div>
-        </div>
-    </main>
+  <section class="case-body">
+    <div class="case-prose">
+      <h2>From Unstructured Feeds to Actionable STIX 2.1 Graphs</h2>
+      <p>During rapid geopolitical cyber escalations, indicators, hacktivist claims, and malware payloads fragment across Telegram channels, darknet forums, and X posts far faster than analysts can manually author STIX bundles.</p>
+      <p>For my MSc Cyber Security dissertation at the <strong>University of Southampton</strong> (Distinction, highest marks in cohort, ECS Research Prize), I fine-tuned <strong>LLaMA 3.1</strong> with LoRA adapters on a custom STIX 2.1 dataset to extract structured Threat Actor, Malware, Indicator, Vulnerability, and Campaign objects with <strong>84% CTI analysis accuracy</strong>, pairing deterministic regex extractors with LLM inference to reduce non-deterministic variance by 30%.</p>
+      <p>Applied to the <strong>Operation Sindoor</strong> cyber escalation, the pipeline reconstructed threat-actor TTPs (MITRE ATT&amp;CK), IOCs, and campaign timelines into a public interactive D3 graph cited in global media.</p>
+    </div>
 
-    <footer style="background-color: #f2f2f2; color: #1a1a1a; padding: 80px 0 40px;">
-        <div class="container">
-            <div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-                <div style="font-size: 28px; font-weight: 700; margin-bottom: 16px;">AK</div>
-                
-                <div style="display: flex; gap: 24px; margin: 24px 0;">
-                    <a href="https://www.linkedin.com/in/ashishkhar" target="_blank" style="color: #1a1a1a; font-size: 20px;" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://medium.com/@kharbandaashish01" target="_blank" style="color: #1a1a1a; font-size: 20px;" aria-label="Medium blog">
-                        <i class="fab fa-medium"></i>
-                    </a>
-                    <a href="https://github.com/ashishkhar" target="_blank" style="color: #1a1a1a; font-size: 20px;" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
-                
-                <div style="width: 40px; height: 1px; background-color: rgba(0, 0, 0, 0.2); margin: 24px 0;"></div>
-                
-                <p style="font-size: 14px; color: rgba(0, 0, 0, 0.6);">&copy; 2024 Ashish Kharbanda. All rights reserved.</p>
-                
-                <div style="margin-top: 40px;">
-                    <a href="#" style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background-color: rgba(0, 0, 0, 0.05); color: #1a1a1a; transition: all 0.3s ease;" aria-label="Back to top">
-                        <i class="fas fa-arrow-up"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </footer>
+    <div class="spec-card">
+      <h3 class="spec-card__head">Architecture Summary</h3>
+      <p class="spec-card__body" style="margin-bottom:10px;"><strong>Ingestion:</strong> Telegram, darknet, and X open-source intelligence streams.</p>
+      <p class="spec-card__body" style="margin-bottom:10px;"><strong>Extraction:</strong> Fine-tuned LLaMA 3.1 + schema-validated STIX 2.1 JSON generation (84% accuracy).</p>
+      <p class="spec-card__body"><strong>Visualization:</strong> Interactive D3.js relationship explorer with temporal scrubbing, actor-to-malware lineage, and exportable STIX bundles.</p>
+      <p class="chips" style="margin-top:14px;">
+        <span class="chip" style="background:#ffffff;">LLaMA 3.1</span>
+        <span class="chip" style="background:#ffffff;">STIX 2.1</span>
+        <span class="chip" style="background:#ffffff;">MITRE ATT&amp;CK</span>
+        <span class="chip" style="background:#ffffff;">D3.js</span>
+        <span class="chip" style="background:#ffffff;">Python</span>
+      </p>
+    </div>
+  </section>
+</main>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="../js/script.js"></script>
-    <script>
-        // Initialize AOS with custom settings
-        document.addEventListener('DOMContentLoaded', function() {
-            AOS.init({
-                duration: 1000,
-                easing: 'ease-out-cubic',
-                once: true,
-                offset: 50
-            });
-        });
-    </script>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span>© 2026 Ashish Kharbanda</span>
+    <a href="../index.html">← Back to Portfolio</a>
+  </div>
+</footer>
 </body>
-</html> 
+</html>

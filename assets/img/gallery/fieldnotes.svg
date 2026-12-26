@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="790" viewBox="0 0 720 790">
+  <defs>
+    <pattern id="speck" width="22" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="1.15" fill="#17233b" opacity=".11"/>
+      <circle cx="15" cy="12" r=".8" fill="#17233b" opacity=".08"/>
+      <path d="M7 16l3-1M18 3l2 1" stroke="#17233b" stroke-width=".7" opacity=".1" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <path d="M0 1h12M0 7h12" stroke="#fff" stroke-width="1.2" opacity=".16"/>
+    </pattern>
+    <style>
+      .ink{stroke:#17233b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fine{stroke:#17233b;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+      .wash{fill:url(#speck)}
+      .scribble{fill:none;stroke:#17233b;stroke-width:2;stroke-linecap:round;opacity:.7}
+    </style>
+  </defs>
+  <rect width="720" height="790" fill="#fff"/>
+  <!-- 01 CRT analyst -->
+  <g transform="translate(35 38)">
+    <path d="M13 119c16-37 46-70 84-75 36-6 67 14 83 47 13 28 2 59-15 76H29c-17-12-23-28-16-48z" fill="#c7d9b5"/>
+    <path d="M23 119c17-28 36-44 58-51 29-9 57 2 76 23l-7 61H26z" fill="#8daa87" opacity=".9"/>
+    <path d="M40 146l24-14 8 21-23 17zM148 133l24 12-11 20-27-9z" fill="#f7b59a" class="ink"/>
+    <ellipse cx="100" cy="48" rx="23" ry="28" fill="#f7b59a" class="ink"/>
+    <path d="M78 39c6-21 32-30 47-14l4 13-13-6-9 9-15-4-9 11z" fill="#e86b3d" class="ink"/>
+    <path d="M84 71l-8 37 27 13 19-23 8 32 27-5-10-48" fill="#e86b3d" class="ink"/>
+    <path d="M70 148l-9 33M128 145l16 34" class="ink" fill="none"/>
+    <path d="M42 177h113" class="ink" fill="none"/>
+    <path d="M76 127l-36-14 3-47 79-12 20 28-8 43z" fill="#f4c86b" class="ink"/>
+    <path d="M52 73l63-8 11 21-66 10z" fill="#2e7fb6" class="fine"/>
+    <path d="M59 84l15-4 10 8-15 4zM85 78l19-3 11 8-20 3z" fill="#f8e4bd" class="fine"/>
+    <path d="M57 105c18 8 43 9 68 0" class="scribble"/>
+    <path d="M26 165c27 8 42 9 60 5M131 174c16 5 27 4 40-2" class="scribble"/>
+    <path d="M21 124h27M148 121h25" stroke="#c84945" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 02 drone survey -->
+  <g transform="translate(260 36)">
+    <path d="M37 66c-14-10-21-28-11-41 9-12 27-8 37 2 9 10 7 26-3 38M151 66c14-10 21-28 11-41-9-12-27-8-37 2-9 10-7 26 3 38" fill="#f7b59a" class="ink"/>
+    <path d="M55 57c24-15 61-15 88 0l-11 39-65-1z" fill="#e86b3d" class="ink"/>
+    <path d="M69 58l25-15 27 16-15 26-31-2z" fill="#2e7fb6" class="ink"/>
+    <path d="M79 62l19-11 19 12-12 15-23-2z" fill="#f4c86b" class="fine"/>
+    <path d="M89 94l-4 31M119 94l8 31" class="ink" fill="none"/>
+    <path d="M75 126l18 5-4 13-18-5zM118 128l18-5 4 13-18 6z" fill="#17233b" class="ink"/>
+    <path d="M91 105c10 5 19 5 30 0" class="scribble"/>
+    <path d="M24 30c19-15 36-16 51-5M141 25c16-11 34-9 50 5" class="fine" fill="none"/>
+    <path d="M35 19l-8-10M171 19l8-10" class="ink" fill="none"/>
+    <path d="M8 133c26-16 49-20 68-17M139 116c21-3 42 2 64 17" stroke="#8daa87" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M13 138c23-14 44-17 63-13M143 121c21-1 40 5 57 16" class="scribble"/>
+    <path d="M21 144l11 18 13-7 9 13M185 144l-11 18-13-7-9 13" fill="#c7d9b5" class="ink"/>
+  </g>
+
+  <!-- 03 telescope watcher -->
+  <g transform="translate(495 39)">
+    <path d="M15 146c14-38 27-74 56-98 27-22 57-16 74 9 18 27 13 61-4 89z" fill="#c7d9b5"/>
+    <path d="M37 138c8-33 13-65 39-82 19-12 40-7 52 11 12 20 8 47-4 70z" fill="#8daa87" opacity=".8"/>
+    <path d="M120 94l39-47 18 14-39 48z" fill="#e86b3d" class="ink"/>
+    <path d="M151 46l19-16 17 16-15 17z" fill="#2e7fb6" class="ink"/>
+    <path d="M128 94l-13 39M161 91l23 41M144 102l-7 37" class="ink" fill="none"/>
+    <path d="M110 135l18 1M148 135l28 2M133 140l-20 21M172 140l18 20" class="fine" fill="none"/>
+    <ellipse cx="86" cy="91" rx="23" ry="28" fill="#f7b59a" class="ink"/>
+    <path d="M65 85c7-24 32-30 47-13l-5 13-12-6-9 7-18-1z" fill="#17233b" class="ink"/>
+    <path d="M70 111c9 10 22 11 32 3M54 137l31-12 31 16" class="ink" fill="none"/>
+    <path d="M38 164c30-9 66-10 111 1" stroke="#c84945" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M25 46c9-13 19-18 31-21M177 12c11 5 18 13 23 25" class="scribble"/>
+    <circle cx="203" cy="24" r="5" fill="#f4c86b" class="ink"/>
+    <circle cx="27" cy="28" r="4" fill="#f4c86b" class="ink"/>
+  </g>
+
+  <!-- 04 satellite -->
+  <g transform="translate(34 218)">
+    <path d="M17 89c9-35 39-65 76-72 38-7 75 11 94 42 14 23 9 52-9 73H30C13 120 9 106 17 89z" fill="#dce7d2"/>
+    <path d="M55 91l33-38 39 23-18 38z" fill="#e86b3d" class="ink"/>
+    <path d="M80 67l17-19 18 13-14 22z" fill="#f4c86b" class="fine"/>
+    <path d="M127 65l33-28M135 86l46-2M72 67L40 38M75 91l-35 18" class="ink" fill="none"/>
+    <path d="M35 35l-12-7M25 48L9 47M42 105l-10 14M175 37l13-7M181 84l16 4" class="fine" fill="none"/>
+    <path d="M96 91l-3 29M118 96l10 26" class="ink" fill="none"/>
+    <path d="M81 125c24 10 46 10 69 1" class="scribble"/>
+    <path d="M52 133c30 18 81 17 112-1" stroke="#2e7fb6" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M70 33c12-16 29-25 48-28" stroke="#c84945" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="126" cy="9" r="5" fill="#c84945"/>
+    <path d="M22 75c8-7 17-10 26-11M158 114c12-4 22-2 31 4" class="scribble"/>
+  </g>
+
+  <!-- 05 camera operator -->
+  <g transform="translate(266 216)">
+    <path d="M19 140c10-41 32-72 69-77 41-6 78 15 91 52 7 20 2 39-9 55H37c-16-7-23-17-18-30z" fill="#f7b59a"/>
+    <path d="M46 126c8-34 27-50 54-53 29-3 53 12 63 35l-7 34H46z" fill="#e86b3d" opacity=".9"/>
+    <ellipse cx="89" cy="83" rx="23" ry="28" fill="#f7b59a" class="ink"/>
+    <path d="M68 72c7-22 32-27 47-13l8 15-14-5-13 8-14-7-12 10z" fill="#17233b" class="ink"/>
+    <path d="M77 105l-11 39 34 14 20-30 10 29 29-4-16-44" fill="#2e7fb6" class="ink"/>
+    <path d="M91 129l-2 39M128 125l11 42" class="ink" fill="none"/>
+    <path d="M69 150l-28-28 14-12 26 30M132 148l31-22 11 15-34 25" fill="#f4c86b" class="ink"/>
+    <path d="M34 91l-18-14 11-18 28 11 11 23z" fill="#17233b" class="ink"/>
+    <circle cx="41" cy="72" r="13" fill="#2e7fb6" class="fine"/>
+    <circle cx="41" cy="72" r="5" fill="#f4c86b"/>
+    <path d="M18 160h156" class="ink" fill="none"/>
+    <path d="M31 171c31 6 63 6 98 0M139 171l29-1" class="scribble"/>
+    <path d="M144 74c13-13 25-18 38-14" stroke="#c84945" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 06 lab microscope -->
+  <g transform="translate(497 218)">
+    <path d="M22 139c12-38 42-63 80-63 37 0 66 23 80 60 5 13 3 25-5 34H28c-11-8-12-18-6-31z" fill="#c7d9b5"/>
+    <path d="M43 151c18-28 37-40 61-40 29 0 48 18 60 44H42z" fill="#8daa87"/>
+    <path d="M99 71l-18-41 15-8 20 43" fill="#2e7fb6" class="ink"/>
+    <path d="M99 32l-22-12 8-14 25 12z" fill="#e86b3d" class="ink"/>
+    <path d="M93 67l34 27-19 22-31-26z" fill="#f4c86b" class="ink"/>
+    <circle cx="106" cy="101" r="9" fill="#c84945" class="fine"/>
+    <path d="M102 112l-14 31M126 107l18 37M86 148h64" class="ink" fill="none"/>
+    <path d="M63 153c-3-25 4-47 24-58" class="ink" fill="none"/>
+    <ellipse cx="68" cy="83" rx="20" ry="25" fill="#f7b59a" class="ink"/>
+    <path d="M50 79c5-20 25-27 39-14l5 12-14-3-10 7-14-1z" fill="#e86b3d" class="ink"/>
+    <path d="M52 107l-11 36 28 13 14-29" fill="#e86b3d" class="ink"/>
+    <path d="M41 151l-23 18M84 146l-3 23" class="ink" fill="none"/>
+    <path d="M30 174c36 6 89 7 147 0" class="scribble"/>
+    <path d="M32 51c-10-12-12-25-4-38M148 65c13-8 24-9 36-4" class="fine" fill="none"/>
+  </g>
+
+  <!-- 07 threat map navigator -->
+  <g transform="translate(35 407)">
+    <path d="M16 132c10-42 41-72 80-76 38-4 72 18 87 54 8 19 4 37-6 54H30c-14-9-19-18-14-32z" fill="#dce7d2"/>
+    <path d="M30 126l64-64 70 59-29 31H38z" fill="#2e7fb6" class="ink"/>
+    <path d="M47 117l50-44 48 42-23 25H54z" fill="#f4c86b" class="fine"/>
+    <path d="M64 105l28-12 13 10-24 18zM111 87l19 13-14 12-18-9z" fill="#e86b3d" class="fine"/>
+    <path d="M75 128c25-10 44-9 66 0" class="scribble"/>
+    <ellipse cx="87" cy="50" rx="21" ry="26" fill="#f7b59a" class="ink"/>
+    <path d="M68 43c5-20 27-29 42-16l8 15-14-4-10 8-16-3z" fill="#17233b" class="ink"/>
+    <path d="M71 74l-15 39 34 15 14-32 23 25 18-14-35-38" fill="#c84945" class="ink"/>
+    <path d="M69 112l-17 43M120 110l25 38" class="ink" fill="none"/>
+    <path d="M46 155h34M138 151h30" class="ink" fill="none"/>
+    <path d="M31 84l-17-21M148 60l18-19" class="fine" fill="none"/>
+    <circle cx="14" cy="61" r="5" fill="#e86b3d" class="ink"/>
+    <circle cx="169" cy="38" r="5" fill="#e86b3d" class="ink"/>
+  </g>
+
+  <!-- 08 rover fieldwork -->
+  <g transform="translate(265 405)">
+    <path d="M15 140c15-33 37-54 71-62 39-9 78 6 95 38 10 20 7 37-6 51H29c-14-6-20-14-14-27z" fill="#f7b59a"/>
+    <path d="M28 137c26-19 51-28 80-28 30 0 53 9 70 27l-9 18H38z" fill="#e86b3d" opacity=".85"/>
+    <path d="M54 127l78-20 28 22-13 24H48z" fill="#2e7fb6" class="ink"/>
+    <path d="M69 123l20-7 11 8-24 8zM108 113l19-3 11 10-18 7z" fill="#f4c86b" class="fine"/>
+    <circle cx="66" cy="154" r="15" fill="#17233b" class="ink"/>
+    <circle cx="66" cy="154" r="6" fill="#c84945"/>
+    <circle cx="149" cy="151" r="15" fill="#17233b" class="ink"/>
+    <circle cx="149" cy="151" r="6" fill="#c84945"/>
+    <path d="M95 105l-5-37 12-3 13 37M102 66l28-20" class="ink" fill="none"/>
+    <circle cx="138" cy="41" r="9" fill="#f4c86b" class="ink"/>
+    <path d="M34 102c12-17 20-31 24-48M168 91c7-13 10-25 9-38" stroke="#8daa87" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M31 99c13-15 21-28 27-45M169 90c6-13 9-24 8-37" class="scribble"/>
+    <path d="M39 176c38 5 82 5 133-2" class="ink" fill="none"/>
+  </g>
+
+  <!-- 09 signal hunter -->
+  <g transform="translate(497 404)">
+    <path d="M15 136c13-38 41-61 77-65 39-5 72 15 87 50 9 20 7 38-4 54H31c-14-8-21-19-16-39z" fill="#c7d9b5"/>
+    <path d="M31 138c18-29 42-46 68-48 29-2 50 14 66 40l-10 39H38z" fill="#8daa87"/>
+    <path d="M63 73l-19-26 13-11 26 27" class="ink" fill="none"/>
+    <path d="M62 41c-16-7-29-5-40 5M70 31c-5-16-1-28 9-37" class="fine" fill="none"/>
+    <circle cx="72" cy="45" r="11" fill="#f4c86b" class="ink"/>
+    <path d="M104 85l37-26 20 24-32 26z" fill="#e86b3d" class="ink"/>
+    <circle cx="136" cy="79" r="11" fill="#2e7fb6" class="fine"/>
+    <path d="M145 98l20 26M132 108l-2 30M105 116l-22 28" class="ink" fill="none"/>
+    <ellipse cx="94" cy="79" rx="21" ry="25" fill="#f7b59a" class="ink"/>
+    <path d="M75 69c5-19 27-28 41-14l7 13-13-4-10 8-15-4z" fill="#17233b" class="ink"/>
+    <path d="M77 103l-13 37 31 16 20-32 20 17 14-17-31-30" fill="#2e7fb6" class="ink"/>
+    <path d="M36 171c34 8 91 8 146-1" class="scribble"/>
+    <path d="M168 45l18-17M170 60l23-2" stroke="#c84945" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 10 central research constellation -->
+  <g transform="translate(197 590)">
+    <path d="M-5 74c26-56 76-82 135-76 53 6 92 40 108 83 10 27 2 55-17 73H23C1 143-15 111-5 74z" fill="#f7d8c7"/>
+    <path d="M16 91c27-42 62-59 105-57 45 2 77 27 96 67l-14 49H31z" fill="#e86b3d" opacity=".9"/>
+    <path d="M39 114c19-28 45-44 77-44 37 0 67 19 87 48l-17 33H48z" fill="#2e7fb6" class="ink"/>
+    <path d="M63 106l31-17 26 8-17 29-35 3z" fill="#f4c86b" class="fine"/>
+    <path d="M112 89l25-11 25 15-11 21-29-3z" fill="#c7d9b5" class="fine"/>
+    <path d="M83 145l-3 49M141 145l8 49" class="ink" fill="none"/>
+    <path d="M67 190l-25 0M146 190l31 0" class="ink" fill="none"/>
+    <ellipse cx="111" cy="54" rx="27" ry="32" fill="#f7b59a" class="ink"/>
+    <path d="M85 46c7-26 36-36 55-17l9 16-16-5-13 9-18-6-13 9z" fill="#17233b" class="ink"/>
+    <path d="M91 83c13 11 28 13 42 3" class="ink" fill="none"/>
+    <path d="M64 93l-38-30 10-13 41 27M150 93l41-28 10 15-42 31" fill="#f4c86b" class="ink"/>
+    <circle cx="31" cy="51" r="8" fill="#c84945" class="ink"/>
+    <circle cx="192" cy="69" r="8" fill="#c84945" class="ink"/>
+    <path d="M50 38c12-20 29-31 49-37M151 26c18-5 35 1 49 17M44 14l-9-9M181 13l11-11" class="fine" fill="none"/>
+    <circle cx="102" cy="3" r="6" fill="#f4c86b" class="ink"/>
+    <circle cx="206" cy="43" r="5" fill="#2e7fb6" class="ink"/>
+    <circle cx="28" cy="26" r="5" fill="#2e7fb6" class="ink"/>
+    <path d="M29 157c49 12 115 13 178 0" class="scribble"/>
+    <path d="M8 204c46 7 124 8 199-2" stroke="#17233b" stroke-width="3" fill="none" opacity=".55"/>
+    <path d="M18 215c42 4 121 4 181-3" stroke="#8daa87" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- loose ink flecks, binding the sheet -->
+  <g fill="#c84945">
+    <circle cx="222" cy="183" r="3"/><circle cx="472" cy="180" r="4"/><circle cx="226" cy="378" r="3"/><circle cx="479" cy="376" r="3"/><circle cx="220" cy="570" r="4"/><circle cx="481" cy="565" r="3"/>
+  </g>
+  <g fill="#f4c86b">
+    <path d="M207 192l8-4 3 8-8 4z"/><path d="M465 190l8-3 3 8-8 3z"/><path d="M210 388l8-4 3 8-8 4z"/><path d="M474 382l8-4 3 8-8 4z"/>
+  </g>
+</svg>
